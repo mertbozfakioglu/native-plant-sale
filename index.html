@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Oaktown Nursery – Native Plant Browser</title>
+<style>
+  /* ── Reset & base ── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root {
+    --green:   #3a6b35;
+    --green2:  #5a8f53;
+    --bg:      #f7f5f0;
+    --card-bg: #ffffff;
+    --border:  #ddd8ce;
+    --text:    #2a2a2a;
+    --muted:   #6b6b6b;
+    --badge-bg:#eef4ec;
+    --cart-bg: #fffdf7;
+    --cart-border: #d4c9a8;
+    --shadow:  0 1px 4px rgba(0,0,0,.08);
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    font-size: 14px;
+    min-height: 100vh;
+  }
+
+  /* ── Header ── */
+  header {
+    background: var(--green);
+    color: #fff;
+    padding: 18px 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 6px rgba(0,0,0,.2);
+  }
+  header h1 { font-size: 1.25rem; font-weight: 600; flex: 1; }
+  #cart-badge {
+    background: #fff;
+    color: var(--green);
+    border-radius: 99px;
+    padding: 5px 14px;
+    font-weight: 700;
+    font-size: .85rem;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: transform .15s;
+  }
+  #cart-badge:hover { transform: scale(1.05); }
+
+  /* ── Layout ── */
+  .layout {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 0;
+    max-width: 1600px;
+    margin: 0 auto;
+  }
+
+  /* ── Sidebar / filters ── */
+  .sidebar {
+    padding: 20px 16px;
+    border-right: 1px solid var(--border);
+    background: var(--card-bg);
+    position: sticky;
+    top: 57px;
+    height: calc(100vh - 57px);
+    overflow-y: auto;
+  }
+  .sidebar h2 {
+    font-size: .75rem;
+    text-transform: uppercase;
+    letter-spacing: .08em;
+    color: var(--muted);
+    margin-bottom: 12px;
+    margin-top: 18px;
+  }
+  .sidebar h2:first-child { margin-top: 0; }
+  .filter-group { margin-bottom: 4px; }
+  .filter-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    padding: 3px 0;
+    color: var(--text);
+  }
+  .filter-group input[type="checkbox"] { accent-color: var(--green); }
+
+  input[type="text"] {
+    width: 100%;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-size: 14px;
+    background: #fff;
+    margin-bottom: 14px;
+  }
+  input[type="text"]:focus { outline: 2px solid var(--green2); border-color: transparent; }
+
+  /* ── Main content ── */
+  .main { padding: 20px; }
+
+  .toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+  }
+  .toolbar select {
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-size: 13px;
+    background: #fff;
+    cursor: pointer;
+  }
+  #result-count { color: var(--muted); font-size: 13px; margin-left: auto; }
+
+  /* ── Plant grid ── */
+  #plant-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+  }
+
+  .plant-card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow .15s, transform .15s;
+  }
+  .plant-card:hover { box-shadow: 0 4px 14px rgba(0,0,0,.12); transform: translateY(-2px); }
+
+  .plant-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+    background: #e8ede7;
+    display: block;
+  }
+  .plant-img-placeholder {
+    width: 100%;
+    height: 160px;
+    background: linear-gradient(135deg, #d4e6d0, #b8d4b2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+  }
+
+  .card-body { padding: 12px; flex: 1; display: flex; flex-direction: column; gap: 6px; }
+  .card-name {
+    font-style: italic;
+    font-weight: 600;
+    font-size: .95rem;
+    line-height: 1.3;
+    color: var(--text);
+  }
+  .card-common {
+    font-size: .8rem;
+    color: var(--muted);
+    margin-top: -4px;
+  }
+  .card-category {
+    display: inline-block;
+    background: var(--badge-bg);
+    color: var(--green);
+    border-radius: 4px;
+    padding: 2px 7px;
+    font-size: .72rem;
+    font-weight: 600;
+    margin-bottom: 2px;
+  }
+
+  .attrs { display: flex; flex-direction: column; gap: 4px; margin-top: 4px; }
+  .attr-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    font-size: .78rem;
+    color: var(--text);
+  }
+  .attr-icon { width: 16px; text-align: center; color: var(--green2); flex-shrink: 0; margin-top: 1px; }
+  .attr-label { color: var(--muted); flex-shrink: 0; min-width: 40px; }
+
+  .pill-list { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 2px; }
+  .pill {
+    background: #f0f0ea;
+    border-radius: 3px;
+    padding: 1px 5px;
+    font-size: .72rem;
+    color: #555;
+  }
+  .pill.season-spring  { background: #d8f0d5; color: #2a6b24; }
+  .pill.season-summer  { background: #fff3c2; color: #7a5c00; }
+  .pill.season-fall    { background: #ffe0c0; color: #8a4000; }
+  .pill.season-winter  { background: #dce8ff; color: #1a3b80; }
+
+  /* ── Card footer / add to cart ── */
+  .card-footer {
+    padding: 10px 12px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .qty-control {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .qty-btn {
+    width: 28px;
+    height: 28px;
+    background: #f5f5f0;
+    border: none;
+    cursor: pointer;
+    font-size: 1rem;
+    line-height: 1;
+    color: var(--green);
+    transition: background .1s;
+  }
+  .qty-btn:hover { background: var(--badge-bg); }
+  .qty-input {
+    width: 36px;
+    height: 28px;
+    border: none;
+    border-left: 1px solid var(--border);
+    border-right: 1px solid var(--border);
+    text-align: center;
+    font-size: 13px;
+    font-family: inherit;
+    -moz-appearance: textfield;
+  }
+  .qty-input::-webkit-outer-spin-button,
+  .qty-input::-webkit-inner-spin-button { -webkit-appearance: none; }
+  .add-btn {
+    flex: 1;
+    background: var(--green);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: .82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background .15s;
+  }
+  .add-btn:hover { background: var(--green2); }
+  .add-btn.in-cart { background: #4a8a43; }
+
+  /* ── Cart panel ── */
+  #cart-panel {
+    position: fixed;
+    right: 0; top: 0; bottom: 0;
+    width: 380px;
+    background: var(--cart-bg);
+    border-left: 1px solid var(--cart-border);
+    z-index: 200;
+    display: flex;
+    flex-direction: column;
+    transform: translateX(100%);
+    transition: transform .25s ease;
+    box-shadow: -4px 0 20px rgba(0,0,0,.12);
+  }
+  #cart-panel.open { transform: translateX(0); }
+
+  .cart-header {
+    padding: 16px 20px;
+    border-bottom: 1px solid var(--cart-border);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--green);
+    color: #fff;
+  }
+  .cart-header h2 { flex: 1; font-size: 1rem; }
+  #close-cart {
+    background: none; border: none; color: #fff;
+    font-size: 1.4rem; cursor: pointer; line-height: 1;
+  }
+
+  .cart-items { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+  .cart-empty { text-align: center; color: var(--muted); padding: 40px 20px; }
+
+  .cart-item {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .cart-item-img {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 5px;
+    flex-shrink: 0;
+    background: #e0e8de;
+  }
+  .cart-item-info { flex: 1; min-width: 0; }
+  .cart-item-name { font-style: italic; font-size: .85rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cart-item-common { font-size: .75rem; color: var(--muted); }
+  .cart-item-qty {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .cart-qty-btn {
+    width: 24px; height: 24px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: #f5f5f0;
+    cursor: pointer;
+    font-size: .9rem;
+    line-height: 1;
+  }
+  .cart-qty-val { min-width: 24px; text-align: center; font-weight: 600; }
+  .remove-btn {
+    background: none; border: none; color: #cc3333; cursor: pointer; font-size: 1.1rem; padding: 2px;
+  }
+
+  .cart-footer {
+    padding: 16px 20px;
+    border-top: 1px solid var(--cart-border);
+  }
+  .cart-total { font-weight: 700; margin-bottom: 12px; font-size: .95rem; }
+  .cart-actions { display: flex; gap: 8px; }
+  .btn-print, .btn-clear {
+    flex: 1;
+    padding: 9px;
+    border-radius: 6px;
+    font-size: .85rem;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+  }
+  .btn-print { background: var(--green); color: #fff; }
+  .btn-print:hover { background: var(--green2); }
+  .btn-clear { background: #f0ede5; color: var(--text); }
+  .btn-clear:hover { background: #e5e0d5; }
+
+  /* ── Overlay ── */
+  #overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.35);
+    z-index: 150;
+  }
+  #overlay.show { display: block; }
+
+  /* ── Empty state ── */
+  .empty-state {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 60px 20px;
+    color: var(--muted);
+  }
+  .empty-state p { font-size: 1.1rem; }
+
+  /* ── Calscape link ── */
+  .calscape-link {
+    font-size: .72rem;
+    color: var(--green2);
+    text-decoration: none;
+    margin-top: auto;
+  }
+  .calscape-link:hover { text-decoration: underline; }
+
+  @media (max-width: 768px) {
+    .layout { grid-template-columns: 1fr; }
+    .sidebar { position: static; height: auto; border-right: none; border-bottom: 1px solid var(--border); }
+    #cart-panel { width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🌿 Oaktown Nursery – Native Plants</h1>
+  <button id="cart-badge" onclick="toggleCart()">🛒 Want to Buy (<span id="cart-count">0</span>)</button>
+</header>
+
+<div class="layout">
+  <!-- Sidebar filters -->
+  <aside class="sidebar">
+    <input type="text" id="search-input" placeholder="Search plants…" oninput="applyFilters()">
+
+    <h2>Category</h2>
+    <div id="filter-category"></div>
+
+    <h2>Sun</h2>
+    <div id="filter-sun"></div>
+
+    <h2>Water</h2>
+    <div id="filter-water"></div>
+
+    <h2>Bloom Season</h2>
+    <div id="filter-bloom"></div>
+
+    <h2>Soil Type</h2>
+    <div id="filter-soil"></div>
+  </aside>
+
+  <!-- Main content -->
+  <main class="main">
+    <div class="toolbar">
+      <label>Sort by
+        <select id="sort-select" onchange="applyFilters()">
+          <option value="name-asc">Name A–Z</option>
+          <option value="name-desc">Name Z–A</option>
+          <option value="category">Category</option>
+          <option value="bloom">Bloom Season</option>
+          <option value="water">Water (low→high)</option>
+        </select>
+      </label>
+      <span id="result-count"></span>
+    </div>
+    <div id="plant-grid"></div>
+  </main>
+</div>
+
+<!-- Cart panel -->
+<div id="overlay" onclick="toggleCart()"></div>
+<div id="cart-panel">
+  <div class="cart-header">
+    <h2>🛒 Want to Buy</h2>
+    <button id="close-cart" onclick="toggleCart()">✕</button>
+  </div>
+  <div class="cart-items" id="cart-items">
+    <div class="cart-empty">Your list is empty.<br>Add plants from the grid.</div>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total" id="cart-total"></div>
+    <div class="cart-actions">
+      <button class="btn-print" onclick="printCart()">🖨️ Print List</button>
+      <button class="btn-clear" onclick="clearCart()">Clear All</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ── Data ──────────────────────────────────────────────────────────────────
+let PLANTS = [];
+let cart = {}; // id -> qty
+
+// ── Helpers ───────────────────────────────────────────────────────────────
+const WATER_ORDER = ["Very Low", "Low", "Moderate", "High", "Very High", "Deep Shade"];
+
+function waterRank(w) {
+  if (!w) return 99;
+  for (const [i, lvl] of WATER_ORDER.entries()) {
+    if (w.includes(lvl)) return i;
+  }
+  return 99;
+}
+
+function seasonClass(s) {
+  const m = { Spring: "season-spring", Summer: "season-summer", Fall: "season-fall", Winter: "season-winter" };
+  return m[s] || "";
+}
+
+function uniqueSorted(arr) { return [...new Set(arr)].sort(); }
+
+// ── Filter state ──────────────────────────────────────────────────────────
+const activeFilters = { category: new Set(), sun: new Set(), water: new Set(), bloom: new Set(), soil: new Set() };
+
+// ── Build filter checkboxes ───────────────────────────────────────────────
+function buildFilters() {
+  const categories = uniqueSorted(PLANTS.map(p => p.category));
+  const suns = uniqueSorted(PLANTS.flatMap(p => (p.sun || "").split(",").map(s => s.trim()).filter(Boolean)));
+  const waters = uniqueSorted(PLANTS.flatMap(p => (p.water || "").split(",").map(s => s.trim()).filter(Boolean)));
+  const blooms = ["Spring", "Summer", "Fall", "Winter"];
+  const soils = uniqueSorted(PLANTS.flatMap(p => p.soil || []));
+
+  renderCheckboxes("filter-category", categories, "category");
+  renderCheckboxes("filter-sun", suns, "sun");
+  renderCheckboxes("filter-water", waters, "water");
+  renderCheckboxes("filter-bloom", blooms, "bloom");
+  renderCheckboxes("filter-soil", soils, "soil");
+}
+
+function renderCheckboxes(containerId, values, filterKey) {
+  const el = document.getElementById(containerId);
+  el.innerHTML = values.map(v => `
+    <div class="filter-group">
+      <label>
+        <input type="checkbox" value="${v}" onchange="toggleFilter('${filterKey}', '${v}')">
+        ${v}
+      </label>
+    </div>
+  `).join("");
+}
+
+function toggleFilter(key, value) {
+  if (activeFilters[key].has(value)) activeFilters[key].delete(value);
+  else activeFilters[key].add(value);
+  applyFilters();
+}
+
+// ── Filtering & sorting ───────────────────────────────────────────────────
+function applyFilters() {
+  const query = document.getElementById("search-input").value.trim().toLowerCase();
+  const sort = document.getElementById("sort-select").value;
+
+  let filtered = PLANTS.filter(p => {
+    // Text search
+    if (query) {
+      const hay = `${p.name} ${p.common_name || ""} ${p.category}`.toLowerCase();
+      if (!hay.includes(query)) return false;
+    }
+    // Category
+    if (activeFilters.category.size && !activeFilters.category.has(p.category)) return false;
+    // Sun
+    if (activeFilters.sun.size) {
+      const pSuns = (p.sun || "").split(",").map(s => s.trim());
+      if (!pSuns.some(s => activeFilters.sun.has(s))) return false;
+    }
+    // Water
+    if (activeFilters.water.size) {
+      const pWaters = (p.water || "").split(",").map(s => s.trim());
+      if (!pWaters.some(w => activeFilters.water.has(w))) return false;
+    }
+    // Bloom
+    if (activeFilters.bloom.size) {
+      const pBlooms = p.bloom_seasons || [];
+      if (!pBlooms.some(b => activeFilters.bloom.has(b))) return false;
+    }
+    // Soil
+    if (activeFilters.soil.size) {
+      const pSoils = p.soil || [];
+      if (!pSoils.some(s => activeFilters.soil.has(s))) return false;
+    }
+    return true;
+  });
+
+  // Sort
+  filtered.sort((a, b) => {
+    if (sort === "name-asc") return a.name.localeCompare(b.name);
+    if (sort === "name-desc") return b.name.localeCompare(a.name);
+    if (sort === "category") return a.category.localeCompare(b.category) || a.name.localeCompare(b.name);
+    if (sort === "bloom") {
+      const aB = (a.bloom_seasons || [])[0] || "zzz";
+      const bB = (b.bloom_seasons || [])[0] || "zzz";
+      return aB.localeCompare(bB) || a.name.localeCompare(b.name);
+    }
+    if (sort === "water") return waterRank(a.water) - waterRank(b.water) || a.name.localeCompare(b.name);
+    return 0;
+  });
+
+  renderGrid(filtered);
+  document.getElementById("result-count").textContent = `${filtered.length} plant${filtered.length !== 1 ? "s" : ""}`;
+}
+
+// ── Render plant cards ────────────────────────────────────────────────────
+function renderGrid(plants) {
+  const grid = document.getElementById("plant-grid");
+  if (!plants.length) {
+    grid.innerHTML = `<div class="empty-state"><p>No plants match your filters.</p></div>`;
+    return;
+  }
+  grid.innerHTML = plants.map(p => cardHTML(p)).join("");
+}
+
+function cardHTML(p) {
+  const imgTag = p.image_url
+    ? `<img class="plant-img" src="${p.image_url}" alt="${p.name}" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">`
+    : "";
+  const placeholder = `<div class="plant-img-placeholder" ${p.image_url ? 'style="display:none"' : ""}>🌿</div>`;
+
+  const bloomPills = (p.bloom_seasons || []).map(s =>
+    `<span class="pill ${seasonClass(s)}">${s}</span>`
+  ).join("") || `<span style="color:#aaa;font-size:.75rem">—</span>`;
+
+  const soilPills = (p.soil || []).map(s =>
+    `<span class="pill">${s}</span>`
+  ).join("") || `<span style="color:#aaa;font-size:.75rem">—</span>`;
+
+  const qty = cart[p.id] || 0;
+  const calscapeLink = p.calscape_url
+    ? `<a class="calscape-link" href="${p.calscape_url}" target="_blank" rel="noopener">Calscape ↗</a>`
+    : "";
+
+  return `
+  <div class="plant-card" id="card-${p.id}">
+    ${imgTag}${placeholder}
+    <div class="card-body">
+      <span class="card-category">${p.category}</span>
+      <div class="card-name">${p.name}</div>
+      ${p.common_name ? `<div class="card-common">${p.common_name}</div>` : ""}
+      <div class="attrs">
+        <div class="attr-row">
+          <span class="attr-icon">☀️</span>
+          <span class="attr-label">Sun</span>
+          <span>${p.sun || "—"}</span>
+        </div>
+        <div class="attr-row">
+          <span class="attr-icon">💧</span>
+          <span class="attr-label">Water</span>
+          <span>${p.water || "—"}</span>
+        </div>
+        <div class="attr-row">
+          <span class="attr-icon">🌸</span>
+          <span class="attr-label">Bloom</span>
+          <div class="pill-list">${bloomPills}</div>
+        </div>
+        <div class="attr-row">
+          <span class="attr-icon">🪨</span>
+          <span class="attr-label">Soil</span>
+          <div class="pill-list">${soilPills}</div>
+        </div>
+        ${p.height ? `<div class="attr-row"><span class="attr-icon">📏</span><span class="attr-label">Height</span><span>${p.height}</span></div>` : ""}
+      </div>
+      ${calscapeLink}
+    </div>
+    <div class="card-footer">
+      <div class="qty-control">
+        <button class="qty-btn" onclick="changeQty(${p.id}, -1)">−</button>
+        <input class="qty-input" type="number" id="qty-${p.id}" value="${qty}" min="0" max="99"
+               onchange="setQty(${p.id}, parseInt(this.value)||0)">
+        <button class="qty-btn" onclick="changeQty(${p.id}, 1)">+</button>
+      </div>
+      <button class="add-btn ${qty > 0 ? 'in-cart' : ''}" id="addbtn-${p.id}"
+              onclick="addToCart(${p.id})">
+        ${qty > 0 ? "✓ In List" : "Add to List"}
+      </button>
+    </div>
+  </div>`;
+}
+
+// ── Cart logic ────────────────────────────────────────────────────────────
+function plantById(id) { return PLANTS.find(p => p.id === id); }
+
+function addToCart(id) {
+  const current = cart[id] || 0;
+  if (current === 0) {
+    cart[id] = 1;
+    const input = document.getElementById(`qty-${id}`);
+    if (input) input.value = 1;
+  }
+  updateCartUI();
+  updateCardUI(id);
+}
+
+function changeQty(id, delta) {
+  const current = cart[id] || 0;
+  const next = Math.max(0, current + delta);
+  setQty(id, next);
+}
+
+function setQty(id, qty) {
+  if (qty <= 0) {
+    delete cart[id];
+    qty = 0;
+  } else {
+    cart[id] = qty;
+  }
+  const input = document.getElementById(`qty-${id}`);
+  if (input) input.value = qty;
+  updateCartUI();
+  updateCardUI(id);
+}
+
+function updateCardUI(id) {
+  const qty = cart[id] || 0;
+  const btn = document.getElementById(`addbtn-${id}`);
+  if (btn) {
+    btn.textContent = qty > 0 ? "✓ In List" : "Add to List";
+    btn.classList.toggle("in-cart", qty > 0);
+  }
+}
+
+function updateCartUI() {
+  const total = Object.values(cart).reduce((a, b) => a + b, 0);
+  document.getElementById("cart-count").textContent = total;
+
+  const items = Object.entries(cart).filter(([, q]) => q > 0);
+  const container = document.getElementById("cart-items");
+
+  if (!items.length) {
+    container.innerHTML = `<div class="cart-empty">Your list is empty.<br>Add plants from the grid.</div>`;
+    document.getElementById("cart-total").textContent = "";
+    return;
+  }
+
+  document.getElementById("cart-total").textContent = `${total} plant${total !== 1 ? "s" : ""} total`;
+
+  container.innerHTML = items.map(([idStr, qty]) => {
+    const id = parseInt(idStr);
+    const p = plantById(id);
+    if (!p) return "";
+    const imgTag = p.image_url
+      ? `<img class="cart-item-img" src="${p.image_url}" alt="${p.name}" onerror="this.src=''">`
+      : `<div class="cart-item-img" style="display:flex;align-items:center;justify-content:center;font-size:1.5rem">🌿</div>`;
+    return `
+    <div class="cart-item">
+      ${imgTag}
+      <div class="cart-item-info">
+        <div class="cart-item-name">${p.name}</div>
+        ${p.common_name ? `<div class="cart-item-common">${p.common_name}</div>` : ""}
+      </div>
+      <div class="cart-item-qty">
+        <button class="cart-qty-btn" onclick="setQty(${id}, ${qty - 1})">−</button>
+        <span class="cart-qty-val">${qty}</span>
+        <button class="cart-qty-btn" onclick="setQty(${id}, ${qty + 1})">+</button>
+      </div>
+      <button class="remove-btn" onclick="setQty(${id}, 0)" title="Remove">✕</button>
+    </div>`;
+  }).join("");
+}
+
+function toggleCart() {
+  document.getElementById("cart-panel").classList.toggle("open");
+  document.getElementById("overlay").classList.toggle("show");
+}
+
+function clearCart() {
+  cart = {};
+  document.querySelectorAll(".qty-input").forEach(el => el.value = 0);
+  document.querySelectorAll(".add-btn").forEach(el => { el.textContent = "Add to List"; el.classList.remove("in-cart"); });
+  updateCartUI();
+}
+
+function printCart() {
+  const items = Object.entries(cart).filter(([, q]) => q > 0);
+  if (!items.length) { alert("Your list is empty."); return; }
+  const rows = items.map(([idStr, qty]) => {
+    const p = plantById(parseInt(idStr));
+    return `<tr><td>${p.name}</td><td>${p.common_name || ""}</td><td>${p.category}</td><td style="text-align:center">${qty}</td></tr>`;
+  }).join("");
+  const win = window.open("", "_blank");
+  win.document.write(`
+    <html><head><title>Plant List</title>
+    <style>body{font-family:sans-serif;padding:20px}table{border-collapse:collapse;width:100%}th,td{border:1px solid #ccc;padding:8px;text-align:left}th{background:#3a6b35;color:#fff}tr:nth-child(even){background:#f5f5f0}h1{color:#3a6b35}</style>
+    </head><body>
+    <h1>🌿 Want to Buy – Native Plants</h1>
+    <p>Oaktown Native Plant Nursery &nbsp;|&nbsp; ${new Date().toLocaleDateString()}</p>
+    <table><thead><tr><th>Scientific Name</th><th>Common Name</th><th>Category</th><th>Qty</th></tr></thead>
+    <tbody>${rows}</tbody></table>
+    </body></html>`);
+  win.document.close();
+  win.print();
+}
+
+// ── Init ──────────────────────────────────────────────────────────────────
+fetch("plants.json")
+  .then(r => r.json())
+  .then(data => {
+    PLANTS = data;
+    buildFilters();
+    applyFilters();
+  })
+  .catch(err => {
+    document.getElementById("plant-grid").innerHTML =
+      `<div class="empty-state"><p>Could not load plant data. Make sure plants.json exists.</p></div>`;
+    console.error(err);
+  });
+</script>
+</body>
+</html>

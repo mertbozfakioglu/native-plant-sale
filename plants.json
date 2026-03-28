@@ -1,0 +1,5476 @@
+[
+  {
+    "id": 1,
+    "name": "Equisetum hyemale",
+    "search_name": "Equisetum hyemale",
+    "category": "Fern",
+    "common_name": "Scouring Rush Horsetail",
+    "calscape_url": "https://calscape.org/Equisetum-hyemale-%28Scouring-Rush-Horsetail%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Equisetum_hyemale_image53.jpg",
+    "water": "High, Moderate",
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Rocky"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": null,
+    "height": "3 ft"
+  },
+  {
+    "id": 2,
+    "name": "Polypodium californicum 'Sarah Lyman'",
+    "search_name": "Polypodium californicum",
+    "category": "Fern",
+    "common_name": "California Polypody",
+    "calscape_url": "https://calscape.org/Polypodium-californicum-%28California-Polypody%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0213_2781.jpeg",
+    "water": "Very Low",
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [],
+    "soil_drainage": "Slow",
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": null,
+    "height": "2 ft"
+  },
+  {
+    "id": 3,
+    "name": "Polystichum munitum",
+    "search_name": "Polystichum munitum",
+    "category": "Fern",
+    "common_name": "Western Sword Fern",
+    "calscape_url": "https://calscape.org/Polystichum-munitum-%28Western-Sword-Fern%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Polystichum_munitum_image2.jpg",
+    "water": "Moderate, High",
+    "sun": "Partial Shade, Deep Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium, Slow",
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": null,
+    "height": "2 - 6 ft"
+  },
+  {
+    "id": 4,
+    "name": "Woodwardia fimbriata",
+    "search_name": "Woodwardia fimbriata",
+    "category": "Fern",
+    "common_name": "Giant Chain Fern",
+    "calscape_url": "https://calscape.org/Woodwardia-fimbriata-%28Giant-Chain-Fern%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Woodwardia_fimbriata_image63.jpg",
+    "water": "Moderate",
+    "sun": "Partial Shade, Deep Shade",
+    "soil": [],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": null,
+    "height": "4 - 6 ft"
+  },
+  {
+    "id": 5,
+    "name": "Achillea millefolium",
+    "search_name": "Achillea millefolium",
+    "category": "Perennial",
+    "common_name": "Common Yarrow",
+    "calscape_url": "https://calscape.org/Achillea-millefolium-%28Common-Yarrow%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1208_1424.jpeg",
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade, Deep Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "White",
+    "height": "1 - 3 ft"
+  },
+  {
+    "id": 6,
+    "name": "Anemopsis californica",
+    "search_name": "Anemopsis californica",
+    "category": "Perennial",
+    "common_name": "Yerba Mansa",
+    "calscape_url": "https://calscape.org/Anemopsis-californica-%28Yerba-Mansa%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Anemopsis_californica_image10.jpg",
+    "water": "High, Moderate",
+    "sun": "Partial Shade, Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium, Slow, Standing",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "White, Cream, Red",
+    "height": "4 - 12 in"
+  },
+  {
+    "id": 7,
+    "name": "Anisacarpus madioides",
+    "search_name": "Anisacarpus madioides",
+    "category": "Perennial",
+    "common_name": null,
+    "calscape_url": null,
+    "image_url": null,
+    "water": null,
+    "sun": null,
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": null,
+    "height": null
+  },
+  {
+    "id": 8,
+    "name": "Aquilegia eximia",
+    "search_name": "Aquilegia eximia",
+    "category": "Perennial",
+    "common_name": "Van Houtte's Columbine",
+    "calscape_url": "https://calscape.org/Aquilegia-eximia-%28Van-Houtte%27s-Columbine%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1015_0857.jpeg",
+    "water": "Moderate",
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November"
+    ],
+    "flower_color": "Orange, Red",
+    "height": "8 - 60 in"
+  },
+  {
+    "id": 9,
+    "name": "Arnica chamissonis",
+    "search_name": "Arnica chamissonis",
+    "category": "Perennial",
+    "common_name": "Chamisso Arnica",
+    "calscape_url": "https://calscape.org/Arnica-chamissonis-%28Chamisso-Arnica%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0714_0910.jpeg",
+    "water": "Low, Moderate, High",
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Yellow",
+    "height": "1 - 3 ft"
+  },
+  {
+    "id": 10,
+    "name": "Aruncus dioicus",
+    "search_name": "Aruncus dioicus",
+    "category": "Perennial",
+    "common_name": "Bride's Feathers",
+    "calscape_url": "https://calscape.org/Aruncus-dioicus-%28Bride%27s-Feathers%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Aruncus_dioicus_image58.jpg",
+    "water": "Moderate",
+    "sun": "Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "White",
+    "height": "7 ft"
+  },
+  {
+    "id": 11,
+    "name": "Camissoniopsis cheiranthifolia",
+    "search_name": "Camissoniopsis cheiranthifolia",
+    "category": "Perennial",
+    "common_name": "Beach Primrose",
+    "calscape_url": "https://calscape.org/Camissoniopsis-cheiranthifolia-%28Beach-Primrose%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Camissonia_cheiranthifolia_image3.jpg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Summer",
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Red, Yellow",
+    "height": "1 - 4 in"
+  },
+  {
+    "id": 12,
+    "name": "Cirsium occidentale",
+    "search_name": "Cirsium occidentale",
+    "category": "Perennial",
+    "common_name": "Cobweb Thistle",
+    "calscape_url": "https://calscape.org/Cirsium-occidentale-%28Cobweb-Thistle%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Cirsium_occidentale_image6.jpg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Red, Purple, Pink, White",
+    "height": "2 - 10 ft"
+  },
+  {
+    "id": 13,
+    "name": "Clinopodium douglasii",
+    "search_name": "Clinopodium douglasii",
+    "category": "Perennial",
+    "common_name": "Yerba Buena",
+    "calscape_url": "https://calscape.org/Clinopodium-douglasii-%28Yerba-Buena%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Satureja_douglasii_image1.jpg",
+    "water": "Low, Moderate",
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "White",
+    "height": "4 - 7 in"
+  },
+  {
+    "id": 14,
+    "name": "Datura wrightii",
+    "search_name": "Datura wrightii",
+    "category": "Perennial",
+    "common_name": "Sacred Datura",
+    "calscape_url": "https://calscape.org/Datura-wrightii-%28Sacred-Datura%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Datura_wrightii_image55.jpg",
+    "water": "Low",
+    "sun": "Partial Shade, Full Sun",
+    "soil": [
+      "Sandy",
+      "Loam",
+      "Rocky"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Purple, White",
+    "height": "1 - 5 ft"
+  },
+  {
+    "id": 15,
+    "name": "Delphinium cardinale",
+    "search_name": "Delphinium cardinale",
+    "category": "Perennial",
+    "common_name": "Scarlet Larkspur",
+    "calscape_url": "https://calscape.org/Delphinium-cardinale-%28Scarlet-Larkspur%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Delphinium_cardinale_image51.jpg",
+    "water": "Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Rocky"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Red, Yellow",
+    "height": "3 - 7 ft"
+  },
+  {
+    "id": 16,
+    "name": "Delphinium hesperium",
+    "search_name": "Delphinium hesperium",
+    "category": "Perennial",
+    "common_name": "Western Larkspur",
+    "calscape_url": "https://calscape.org/Delphinium-hesperium-%28Western-Larkspur%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Delphinium_hesperium_image_7.jpg",
+    "water": null,
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "Blue, Pink, White, Purple",
+    "height": "2 - 3 ft"
+  },
+  {
+    "id": 17,
+    "name": "Dudleya brittonii",
+    "search_name": "Dudleya brittonii",
+    "category": "Perennial",
+    "common_name": "Britton's Dudleya",
+    "calscape_url": "https://calscape.org/dudleya-brittonii-brittons-dudleya",
+    "image_url": null,
+    "water": "Extremely Low, Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": null,
+    "height": null
+  },
+  {
+    "id": 18,
+    "name": "Dudleya farinosa",
+    "search_name": "Dudleya farinosa",
+    "category": "Perennial",
+    "common_name": "Bluff Lettuce",
+    "calscape_url": "https://calscape.org/Dudleya-farinosa-%28Bluff-Lettuce%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Dudleya_farinosa_image1.jpg",
+    "water": "Low, Very Low",
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [
+      "Rocky"
+    ],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Red, Yellow, Pink, Green",
+    "height": "4 - 8 in"
+  },
+  {
+    "id": 19,
+    "name": "Epilobium canum",
+    "search_name": "Epilobium canum",
+    "category": "Perennial",
+    "common_name": "California Fuchsia",
+    "calscape_url": "https://calscape.org/Epilobium-canum-%28California-Fuchsia%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1015_0471.jpeg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November"
+    ],
+    "flower_color": "Red",
+    "height": "3 - 18 in"
+  },
+  {
+    "id": 20,
+    "name": "Erigeron glaucus",
+    "search_name": "Erigeron glaucus",
+    "category": "Perennial",
+    "common_name": "Seaside Daisy",
+    "calscape_url": "https://calscape.org/Erigeron-glaucus-%28Seaside-Daisy%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Erigeron_glaucus_image3.jpg",
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Winter",
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Lavender, Yellow",
+    "height": "2 - 12 in"
+  },
+  {
+    "id": 21,
+    "name": "Eriogonum grande var. rubescens",
+    "search_name": "Eriogonum grande rubescens",
+    "category": "Perennial",
+    "common_name": "Redflower Buckwheat",
+    "calscape_url": "https://calscape.org/Eriogonum-grande-%28Redflower-Buckwheat%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Eriogonum_grande_image52.jpg",
+    "water": "Low, Very Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Clay",
+      "Rocky"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November"
+    ],
+    "flower_color": "Cream, Pink, Red, White",
+    "height": "10 - 18 in"
+  },
+  {
+    "id": 22,
+    "name": "Eriogonum latifolium",
+    "search_name": "Eriogonum latifolium",
+    "category": "Perennial",
+    "common_name": "Coast Buckwheat",
+    "calscape_url": "https://calscape.org/Eriogonum-latifolium-%28Coast-Buckwheat%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0716_0742.jpeg",
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Rocky"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November"
+    ],
+    "flower_color": "Cream, Pink, White",
+    "height": "2 ft"
+  },
+  {
+    "id": 23,
+    "name": "Erythranthe dentata",
+    "search_name": "Erythranthe dentata",
+    "category": "Perennial",
+    "common_name": "Coastal Monkeyflower",
+    "calscape_url": "https://calscape.org/Erythranthe-dentata-%28Coastal-Monkeyflower%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1208_1000.jpeg",
+    "water": "High",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow",
+    "height": "10 - 18 in"
+  },
+  {
+    "id": 24,
+    "name": "Eschscholzia californica",
+    "search_name": "Eschscholzia californica",
+    "category": "Perennial",
+    "common_name": "California Poppy",
+    "calscape_url": "https://calscape.org/Eschscholzia-californica-%28California-Poppy%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Eschscholzia_californica_image_25.jpg",
+    "water": "Very Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Summer",
+      "Spring",
+      "Fall",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Orange, Yellow",
+    "height": "2 - 24 in"
+  },
+  {
+    "id": 25,
+    "name": "Euthamia occidentalis",
+    "search_name": "Euthamia occidentalis",
+    "category": "Perennial",
+    "common_name": "Western Goldenrod",
+    "calscape_url": "https://calscape.org/Euthamia-occidentalis-%28Western-Goldenrod%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Euthamia_occidentalis_image1.jpg",
+    "water": "Low, Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow, Standing",
+    "bloom_seasons": [
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November"
+    ],
+    "flower_color": "Yellow",
+    "height": "4 - 6 ft"
+  },
+  {
+    "id": 26,
+    "name": "Fragaria chiloensis",
+    "search_name": "Fragaria chiloensis",
+    "category": "Perennial",
+    "common_name": "Beach Strawberry",
+    "calscape_url": "https://calscape.org/Fragaria-chiloensis-%28Beach-Strawberry%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Fragaria_chiloensis_image50.jpg",
+    "water": "Moderate",
+    "sun": "Partial Shade, Full Sun",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Spring",
+      "Summer",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "White",
+    "height": "1 - 4 in"
+  },
+  {
+    "id": 27,
+    "name": "Fragaria vesca",
+    "search_name": "Fragaria vesca",
+    "category": "Perennial",
+    "common_name": "Woodland Strawberry",
+    "calscape_url": "https://calscape.org/Fragaria-vesca-%28Woodland-Strawberry%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1209_2876.jpeg",
+    "water": "Moderate",
+    "sun": "Deep Shade, Full Sun, Partial Shade",
+    "soil": [
+      "Clay"
+    ],
+    "soil_drainage": "Slow, Medium",
+    "bloom_seasons": [
+      "Winter",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "White",
+    "height": "1 - 12 in"
+  },
+  {
+    "id": 28,
+    "name": "Fragaria virginiana",
+    "search_name": "Fragaria virginiana",
+    "category": "Perennial",
+    "common_name": "Mountain Strawberry",
+    "calscape_url": "https://calscape.org/Fragaria-virginiana-%28Mountain-Strawberry%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Fragaria_virginiana_image2.jpg",
+    "water": "Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "White",
+    "height": "0.8 - 5 in"
+  },
+  {
+    "id": 29,
+    "name": "Grindelia hirsutula",
+    "search_name": "Grindelia hirsutula",
+    "category": "Perennial",
+    "common_name": "Gumweed",
+    "calscape_url": "https://calscape.org/Grindelia-hirsutula-%28Gumweed%29-2",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0615_2755.jpeg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November"
+    ],
+    "flower_color": "Red, Yellow, Purple, Brown",
+    "height": "1 - 2 ft"
+  },
+  {
+    "id": 30,
+    "name": "Heliotropium curassavicum",
+    "search_name": "Heliotropium curassavicum",
+    "category": "Perennial",
+    "common_name": "Seaside Heliotrope",
+    "calscape_url": "https://calscape.org/Heliotropium-curassavicum-%28Seaside-Heliotrope%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0104_0311.jpeg",
+    "water": "Moderate, High",
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Blue, Lavender, White",
+    "height": "1 - 2 ft"
+  },
+  {
+    "id": 31,
+    "name": "Hesperoyucca whipplei",
+    "search_name": "Hesperoyucca whipplei",
+    "category": "Perennial",
+    "common_name": "Chaparral Yucca",
+    "calscape_url": "https://calscape.org/Hesperoyucca-whipplei-%28Chaparral-Yucca%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Hesperoyucca_whipplei_image_30.jpg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Rocky"
+    ],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Purple, Pink, Cream, White",
+    "height": "2 - 12 ft"
+  },
+  {
+    "id": 32,
+    "name": "Heuchera merriamii",
+    "search_name": "Heuchera merriamii",
+    "category": "Perennial",
+    "common_name": "Merriam's Alumroot",
+    "calscape_url": "https://calscape.org/Heuchera-merriamii-%28Merriam%27s-Alumroot%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0313_5014.jpeg",
+    "water": null,
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "Pink, Yellow, Cream",
+    "height": "3 - 9 in"
+  },
+  {
+    "id": 33,
+    "name": "Heuchera micrantha",
+    "search_name": "Heuchera micrantha",
+    "category": "Perennial",
+    "common_name": "Crevice Alumroot",
+    "calscape_url": "https://calscape.org/Heuchera-micrantha-%28Crevice-Alumroot%29-4",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0110_0064.jpeg",
+    "water": "Moderate",
+    "sun": "Partial Shade, Deep Shade",
+    "soil": [
+      "Rocky"
+    ],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Green, Purple, Pink, White",
+    "height": "1 - 3 ft"
+  },
+  {
+    "id": 34,
+    "name": "Horkelia californica",
+    "search_name": "Horkelia californica",
+    "category": "Perennial",
+    "common_name": "California Horkelia",
+    "calscape_url": "https://calscape.org/Horkelia-californica-%28California-Horkelia%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0714_0616.jpeg",
+    "water": "Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Cream, Yellow, White",
+    "height": "4 - 48 in"
+  },
+  {
+    "id": 35,
+    "name": "Lessingia filaginifolia",
+    "search_name": "Lessingia filaginifolia",
+    "category": "Perennial",
+    "common_name": "California Aster",
+    "calscape_url": "https://calscape.org/Corethrogyne-filaginifolia-%28California-Aster%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0916_2223.jpeg",
+    "water": "Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Summer",
+      "Fall",
+      "Winter"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink, Purple, White",
+    "height": "8 - 40 in"
+  },
+  {
+    "id": 36,
+    "name": "Lupinus polyphyllus",
+    "search_name": "Lupinus polyphyllus",
+    "category": "Perennial",
+    "common_name": "Meadow Lupine",
+    "calscape_url": "https://calscape.org/Lupinus-polyphyllus-%28Meadow-Lupine%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Lupinus_polyphyllus_image66.jpg",
+    "water": "High, Moderate",
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Blue, Lavender, Purple",
+    "height": "8 - 60 in"
+  },
+  {
+    "id": 37,
+    "name": "Maianthemum stellatum",
+    "search_name": "Maianthemum stellatum",
+    "category": "Perennial",
+    "common_name": "False Solomon Seal",
+    "calscape_url": "https://calscape.org/Maianthemum-stellatum-%28False-Solomon-Seal%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Maianthemum_stellatum_image64.jpg",
+    "water": "Moderate",
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "White, Red",
+    "height": "2 ft"
+  },
+  {
+    "id": 38,
+    "name": "Oxalis oregana",
+    "search_name": "Oxalis oregana",
+    "category": "Perennial",
+    "common_name": "Redwood Sorrel",
+    "calscape_url": "https://calscape.org/Oxalis-oregana-%28Redwood-Sorrel%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Oxalis_oregana_image3.jpg",
+    "water": "Moderate, High",
+    "sun": "Partial Shade",
+    "soil": [],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink, White",
+    "height": "2 - 16 in"
+  },
+  {
+    "id": 39,
+    "name": "Perideridia kelloggii",
+    "search_name": "Perideridia kelloggii",
+    "category": "Perennial",
+    "common_name": "Kellogg's Yampah",
+    "calscape_url": "https://calscape.org/Perideridia-kelloggii-%28Kellogg%27s-Yampah%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1016_2222.jpeg",
+    "water": "Low, Moderate, Very Low",
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "White, Cream",
+    "height": "5 ft"
+  },
+  {
+    "id": 40,
+    "name": "Petasites frigidus",
+    "search_name": "Petasites frigidus",
+    "category": "Perennial",
+    "common_name": "Arctic Sweet Coltsfoot",
+    "calscape_url": "https://calscape.org/Petasites-frigidus-%28Arctic-Sweet-Coltsfoot%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Petasites_frigidus_image59.jpg",
+    "water": null,
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "Pink, Yellow, White",
+    "height": "4 - 24 in"
+  },
+  {
+    "id": 41,
+    "name": "Phacelia californica",
+    "search_name": "Phacelia californica",
+    "category": "Perennial",
+    "common_name": "California Phacelia",
+    "calscape_url": "https://calscape.org/Phacelia-californica-%28Rock-Phacelia%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0311_0757.jpeg",
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Lavender, White",
+    "height": "6 - 18 in"
+  },
+  {
+    "id": 42,
+    "name": "Phyla nodiflora",
+    "search_name": "Phyla nodiflora",
+    "category": "Perennial",
+    "common_name": "Common Lippia",
+    "calscape_url": "https://calscape.org/Phyla-nodiflora-%28Common-Lippia%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Phyla_nodiflora_image57.jpg",
+    "water": null,
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "White",
+    "height": "1 - 6 in"
+  },
+  {
+    "id": 43,
+    "name": "Rudbeckia occidentalis",
+    "search_name": "Rudbeckia occidentalis",
+    "category": "Perennial",
+    "common_name": "Western Cone Flower",
+    "calscape_url": "https://calscape.org/Rudbeckia-occidentalis-%28Western-Cone-Flower%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Rudbeckia_occidentalis_image52.jpg",
+    "water": "Moderate, High",
+    "sun": "Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Yellow, Purple",
+    "height": "4 - 7 ft"
+  },
+  {
+    "id": 44,
+    "name": "Sanicula crassicaulis",
+    "search_name": "Sanicula crassicaulis",
+    "category": "Perennial",
+    "common_name": "Pacific Sanicle",
+    "calscape_url": "https://calscape.org/Sanicula-crassicaulis-%28Pacific-Sanicle%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Sanicula_crassicaulis_image64.jpg",
+    "water": "Low, Very Low",
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "Yellow",
+    "height": "3 - 7 ft"
+  },
+  {
+    "id": 45,
+    "name": "Scrophularia californica",
+    "search_name": "Scrophularia californica",
+    "category": "Perennial",
+    "common_name": "Bee Plant",
+    "calscape_url": "https://calscape.org/Scrophularia-californica-%28Bee-Plant%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0900_0085.jpeg",
+    "water": "Low",
+    "sun": "Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Red",
+    "height": "2 - 4 ft"
+  },
+  {
+    "id": 46,
+    "name": "Sedum album",
+    "search_name": "Sedum album",
+    "category": "Perennial",
+    "common_name": null,
+    "calscape_url": null,
+    "image_url": null,
+    "water": null,
+    "sun": null,
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": null,
+    "height": null
+  },
+  {
+    "id": 47,
+    "name": "Sedum spathulifolium",
+    "search_name": "Sedum spathulifolium",
+    "category": "Perennial",
+    "common_name": "Yellow Stonecrop",
+    "calscape_url": "https://calscape.org/Sedum-spathulifolium-%28Yellow-Stonecrop%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Sedum_spathulifolium_image4.jpg",
+    "water": "Low",
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [
+      "Rocky"
+    ],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Yellow",
+    "height": "1 - 8 in"
+  },
+  {
+    "id": 48,
+    "name": "Sidalcea malviflora",
+    "search_name": "Sidalcea malviflora",
+    "category": "Perennial",
+    "common_name": "Checker Bloom",
+    "calscape_url": "https://calscape.org/Sidalcea-malviflora-%28Checker-Bloom%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1207_0749.jpeg",
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Green, Pink",
+    "height": "4 - 18 in"
+  },
+  {
+    "id": 49,
+    "name": "Sisyrinchium bellum",
+    "search_name": "Sisyrinchium bellum",
+    "category": "Perennial",
+    "common_name": "Blue-eyed Grass",
+    "calscape_url": "https://calscape.org/Sisyrinchium-bellum-%28Blue-eyed-Grass%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Sisyrinchium_bellum_image_26.jpg",
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Blue, Purple, Lavender",
+    "height": "1 - 2 ft"
+  },
+  {
+    "id": 50,
+    "name": "Sisyrinchium californicum",
+    "search_name": "Sisyrinchium californicum",
+    "category": "Perennial",
+    "common_name": "Yellow Eyed Grass",
+    "calscape_url": "https://calscape.org/Sisyrinchium-californicum-%28Yellow-Eyed-Grass%29",
+    "image_url": null,
+    "water": "Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "Yellow",
+    "height": "8 - 12 in"
+  },
+  {
+    "id": 51,
+    "name": "Solidago velutina ssp. californica",
+    "search_name": "Solidago velutina californica",
+    "category": "Perennial",
+    "common_name": "Threenerve Goldenrod",
+    "calscape_url": "https://calscape.org/Solidago-velutina-%28Threenerve-Goldenrod%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Solidago_velutina_image56.jpg",
+    "water": "Low",
+    "sun": null,
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November"
+    ],
+    "flower_color": "Yellow",
+    "height": "8 - 36 in"
+  },
+  {
+    "id": 52,
+    "name": "Stachys albens",
+    "search_name": "Stachys albens",
+    "category": "Perennial",
+    "common_name": "White Hedge Nettle",
+    "calscape_url": "https://calscape.org/Stachys-albens-%28White-Hedge-Nettle%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Stachys_albens_image54.jpg",
+    "water": "High, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "White",
+    "height": "2 - 4 ft"
+  },
+  {
+    "id": 53,
+    "name": "Stachys bullata",
+    "search_name": "Stachys bullata",
+    "category": "Perennial",
+    "common_name": "California Hedgenettle",
+    "calscape_url": "https://calscape.org/Stachys-bullata-%28California-Hedgenettle%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Stachys_bullata_image9.jpg",
+    "water": "Moderate, High",
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [],
+    "soil_drainage": "Slow, Standing",
+    "bloom_seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November"
+    ],
+    "flower_color": "Lavender",
+    "height": "1 - 3 ft"
+  },
+  {
+    "id": 54,
+    "name": "Symphyotrichum chilense",
+    "search_name": "Symphyotrichum chilense",
+    "category": "Perennial",
+    "common_name": "California Aster",
+    "calscape_url": "https://calscape.org/Symphyotrichum-chilense-%28California-Aster%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1116_2066.jpeg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium, Slow, Standing",
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Yellow, Blue, Lavender",
+    "height": "1 - 3 ft"
+  },
+  {
+    "id": 55,
+    "name": "Thalictrum fendleri var. polycarpum",
+    "search_name": "Thalictrum fendleri polycarpum",
+    "category": "Perennial",
+    "common_name": "Meadow Rue",
+    "calscape_url": "https://calscape.org/Thalictrum-fendleri-%28Meadow-Rue%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Thalictrum_fendleri_image2.jpg",
+    "water": "Low",
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [
+      "Loam"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Yellow",
+    "height": "3 - 6 ft"
+  },
+  {
+    "id": 56,
+    "name": "Trautvetteria caroliniensis",
+    "search_name": "Trautvetteria caroliniensis",
+    "category": "Perennial",
+    "common_name": "Carolina Bugbane",
+    "calscape_url": "https://calscape.org/Trautvetteria-caroliniensis-%28Carolina-Bugbane%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Trautvetteria_caroliniensis_image52.jpg",
+    "water": null,
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "White, Green",
+    "height": "3 - 5 ft"
+  },
+  {
+    "id": 57,
+    "name": "Urtica dioica",
+    "search_name": "Urtica dioica",
+    "category": "Perennial",
+    "common_name": "Common Nettle",
+    "calscape_url": "https://calscape.org/Urtica-dioica-%28Common-Nettle%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0105_1037.jpeg",
+    "water": null,
+    "sun": null,
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": null,
+    "height": null
+  },
+  {
+    "id": 58,
+    "name": "Verbena lasiostachys",
+    "search_name": "Verbena lasiostachys",
+    "category": "Perennial",
+    "common_name": "Vervain",
+    "calscape_url": "https://calscape.org/Verbena-lasiostachys-%28Vervain%29",
+    "image_url": null,
+    "water": "Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay"
+    ],
+    "soil_drainage": "Fast, Medium, Slow, Standing",
+    "bloom_seasons": [
+      "Summer",
+      "Spring",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November"
+    ],
+    "flower_color": "Blue, Purple, Lavender",
+    "height": "3 ft"
+  },
+  {
+    "id": 59,
+    "name": "Viola adunca",
+    "search_name": "Viola adunca",
+    "category": "Perennial",
+    "common_name": "Dog Violet",
+    "calscape_url": "https://calscape.org/Viola-adunca-%28Dog-Violet%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Viola_adunca_image1.jpg",
+    "water": "Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Blue, White, Purple",
+    "height": "6 in"
+  },
+  {
+    "id": 60,
+    "name": "Bouteloua gracilis",
+    "search_name": "Bouteloua gracilis",
+    "category": "Grass",
+    "common_name": "Blue Grama",
+    "calscape_url": "https://calscape.org/Bouteloua-gracilis-%28Blue-Grama%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Bouteloua_gracilis_image52.jpg",
+    "water": "Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam",
+      "Rocky"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Yellow",
+    "height": "6 - 24 in"
+  },
+  {
+    "id": 61,
+    "name": "Calamagrostis nutkaensis",
+    "search_name": "Calamagrostis nutkaensis",
+    "category": "Grass",
+    "common_name": "Pacific Reedgrass",
+    "calscape_url": "https://calscape.org/Calamagrostis-nutkaensis-%28Pacific-Reedgrass%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1110_1992.jpeg",
+    "water": "Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": "Standing",
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "Brown",
+    "height": "3 ft"
+  },
+  {
+    "id": 62,
+    "name": "Deschampsia caespitosa ssp. caespitosa",
+    "search_name": "Deschampsia caespitosa",
+    "category": "Grass",
+    "common_name": null,
+    "calscape_url": null,
+    "image_url": null,
+    "water": null,
+    "sun": null,
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": null,
+    "height": null
+  },
+  {
+    "id": 63,
+    "name": "Elymus californicus",
+    "search_name": "Elymus californicus",
+    "category": "Grass",
+    "common_name": "California Bottle Brush Grass",
+    "calscape_url": "https://calscape.org/Elymus-californicus-%28California-Bottle-Brush-Grass%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0508_2313.jpeg",
+    "water": null,
+    "sun": "Full Sun, Partial Shade, Deep Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "Brown",
+    "height": "3 - 7 ft"
+  },
+  {
+    "id": 64,
+    "name": "Elymus glaucus ssp. glaucus",
+    "search_name": "Elymus glaucus",
+    "category": "Grass",
+    "common_name": "Blue Wildrye",
+    "calscape_url": "https://calscape.org/Elymus-glaucus-%28Blue-Wildrye%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0517_0223.jpeg",
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Yellow",
+    "height": "1 - 5 ft"
+  },
+  {
+    "id": 65,
+    "name": "Elymus triticoides",
+    "search_name": "Elymus triticoides",
+    "category": "Grass",
+    "common_name": "Creeping Wild Rye",
+    "calscape_url": "https://calscape.org/Elymus-triticoides-%28Creeping-Wild-Rye%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Leymus_triticoides_image2.jpg",
+    "water": "Low",
+    "sun": "Partial Shade",
+    "soil": [
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium, Slow",
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "Green",
+    "height": "2 - 4 ft"
+  },
+  {
+    "id": 66,
+    "name": "Festuca idahoensis",
+    "search_name": "Festuca idahoensis",
+    "category": "Grass",
+    "common_name": "Idaho Fescue",
+    "calscape_url": "https://calscape.org/Festuca-idahoensis-%28Idaho-Fescue%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Festuca_idahoensis_image51.jpg",
+    "water": "Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Yellow, Cream",
+    "height": "1 - 3 ft"
+  },
+  {
+    "id": 67,
+    "name": "Festuca rubra",
+    "search_name": "Festuca rubra",
+    "category": "Grass",
+    "common_name": "Red Fescue",
+    "calscape_url": "https://calscape.org/Festuca-rubra-%28Red-Fescue%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0513_2597.jpeg",
+    "water": "High, Low, Moderate",
+    "sun": "Partial Shade, Full Sun",
+    "soil": [
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Yellow",
+    "height": "1 - 3 ft"
+  },
+  {
+    "id": 68,
+    "name": "Koeleria macrantha",
+    "search_name": "Koeleria macrantha",
+    "category": "Grass",
+    "common_name": "Junegrass",
+    "calscape_url": "https://calscape.org/Koeleria-macrantha-%28Junegrass%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0506_2227.jpeg",
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade, Deep Shade",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Yellow, Brown",
+    "height": "8 - 28 in"
+  },
+  {
+    "id": 69,
+    "name": "Melica californica",
+    "search_name": "Melica californica",
+    "category": "Grass",
+    "common_name": "California Melicgrass",
+    "calscape_url": "https://calscape.org/Melica-californica-%28California-Melicgrass%29",
+    "image_url": null,
+    "water": "Low, Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Yellow, Green, Purple",
+    "height": "1 - 4 ft"
+  },
+  {
+    "id": 70,
+    "name": "Melica torreyana",
+    "search_name": "Melica torreyana",
+    "category": "Grass",
+    "common_name": "Torrey's Melicgrass",
+    "calscape_url": "https://calscape.org/Melica-torreyana-%28Torrey%27s-Melicgrass%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0109_1772.jpeg",
+    "water": "Very Low",
+    "sun": "Full Sun, Partial Shade, Deep Shade",
+    "soil": [],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Cream, Green, Purple",
+    "height": "1 - 3 ft"
+  },
+  {
+    "id": 71,
+    "name": "Muhlenbergia rigens",
+    "search_name": "Muhlenbergia rigens",
+    "category": "Grass",
+    "common_name": "Deergrass",
+    "calscape_url": "https://calscape.org/Muhlenbergia-rigens-%28Deergrass%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0515_2493.jpeg",
+    "water": "Low, Moderate",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam",
+      "Rocky"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Yellow, Cream",
+    "height": "4 - 5 ft"
+  },
+  {
+    "id": 72,
+    "name": "Sporobolus airoides",
+    "search_name": "Sporobolus airoides",
+    "category": "Grass",
+    "common_name": "Alkali Sacaton",
+    "calscape_url": "https://calscape.org/Sporobolus-airoides-%28Alkali-Sacaton%29",
+    "image_url": null,
+    "water": "Very Low, Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Yellow",
+    "height": "3 - 4 ft"
+  },
+  {
+    "id": 73,
+    "name": "Stipa lepida",
+    "search_name": "Stipa lepida",
+    "category": "Grass",
+    "common_name": "Foothill Needlegrass",
+    "calscape_url": "https://calscape.org/Stipa-lepida-%28Foothill-Needlegrass%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Stipa_lepida_image_2.jpeg",
+    "water": "Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Slow, Medium",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Brown, Cream, Purple",
+    "height": "2 - 3 ft"
+  },
+  {
+    "id": 74,
+    "name": "Carex barbarae",
+    "search_name": "Carex barbarae",
+    "category": "Sedge",
+    "common_name": "Valley Sedge",
+    "calscape_url": "https://calscape.org/Carex-barbarae-%28Valley-Sedge%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0517_0277.jpeg",
+    "water": "Low, Moderate, High",
+    "sun": "Partial Shade",
+    "soil": [],
+    "soil_drainage": "Slow",
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Cream, Purple, Red",
+    "height": "2 - 3 ft"
+  },
+  {
+    "id": 75,
+    "name": "Carex densa",
+    "search_name": "Carex densa",
+    "category": "Sedge",
+    "common_name": "Dudley's Sedge",
+    "calscape_url": "https://calscape.org/Carex-densa-%28Dudley%27s-Sedge%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0408_1144.jpeg",
+    "water": "Moderate, High",
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "Brown",
+    "height": null
+  },
+  {
+    "id": 76,
+    "name": "Carex praegracilis",
+    "search_name": "Carex praegracilis",
+    "category": "Sedge",
+    "common_name": "Clustered Field Sedge",
+    "calscape_url": "https://calscape.org/Carex-praegracilis-%28Clustered-Field-Sedge%29",
+    "image_url": null,
+    "water": "Moderate",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Green",
+    "height": "2 - 4 ft"
+  },
+  {
+    "id": 77,
+    "name": "Juncus balticus",
+    "search_name": "Juncus balticus",
+    "category": "Rush",
+    "common_name": "Baltic Rush",
+    "calscape_url": "https://calscape.org/Juncus-balticus-%28Baltic-Rush%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Juncus_balticus_image_5.jpeg",
+    "water": "Moderate, High",
+    "sun": "Partial Shade",
+    "soil": [],
+    "soil_drainage": "Fast, Medium, Slow, Standing",
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "Brown",
+    "height": "3 ft"
+  },
+  {
+    "id": 78,
+    "name": "Juncus effusus",
+    "search_name": "Juncus effusus",
+    "category": "Rush",
+    "common_name": "Soft Rush",
+    "calscape_url": "https://calscape.org/Juncus-effusus-%28Soft-Rush%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1007_1097.jpeg",
+    "water": "Moderate, High",
+    "sun": "Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Slow, Standing",
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Brown",
+    "height": "5 - 7 ft"
+  },
+  {
+    "id": 79,
+    "name": "Juncus mexicanus",
+    "search_name": "Juncus mexicanus",
+    "category": "Rush",
+    "common_name": "Mexican Rush",
+    "calscape_url": "https://calscape.org/Juncus-mexicanus-%28Mexican-Rush%29",
+    "image_url": null,
+    "water": "Moderate",
+    "sun": "Partial Shade",
+    "soil": [
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Slow, Standing",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Green, Brown",
+    "height": "4 - 31 in"
+  },
+  {
+    "id": 80,
+    "name": "Juncus patens",
+    "search_name": "Juncus patens",
+    "category": "Rush",
+    "common_name": "Common Rush",
+    "calscape_url": "https://calscape.org/Juncus-patens-%28Common-Rush%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0616_2456.jpeg",
+    "water": "Moderate, High",
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": "Slow, Standing",
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "Red, Brown",
+    "height": "1 - 3 ft"
+  },
+  {
+    "id": 81,
+    "name": "Juncus xiphioides",
+    "search_name": "Juncus xiphioides",
+    "category": "Rush",
+    "common_name": "Irisleaf Rush",
+    "calscape_url": "https://calscape.org/Juncus-xiphioides-%28Irisleaf-Rush%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Juncus_xiphioides_image50.jpg",
+    "water": "Moderate, High",
+    "sun": "Partial Shade",
+    "soil": [],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Brown, Yellow, Red",
+    "height": "1 - 3 ft"
+  },
+  {
+    "id": 82,
+    "name": "Acer circinatum",
+    "search_name": "Acer circinatum",
+    "category": "Tree",
+    "common_name": "Vine Maple",
+    "calscape_url": "https://calscape.org/Acer-circinatum-%28Vine-Maple%29",
+    "image_url": null,
+    "water": "High, Moderate",
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Green, Red, Yellow",
+    "height": "15 - 30 ft"
+  },
+  {
+    "id": 83,
+    "name": "Acer macrophyllum",
+    "search_name": "Acer macrophyllum",
+    "category": "Tree",
+    "common_name": "Big Leaf Maple",
+    "calscape_url": "https://calscape.org/Acer-macrophyllum-%28Big-Leaf-Maple%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0716_0781.jpeg",
+    "water": "Moderate, High",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow, Pink",
+    "height": "30 - 115 ft"
+  },
+  {
+    "id": 84,
+    "name": "Aesculus californica",
+    "search_name": "Aesculus californica",
+    "category": "Tree",
+    "common_name": "California Buckeye",
+    "calscape_url": "https://calscape.org/Aesculus-californica-%28California-Buckeye%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/8253_3202_4146_0117.jpeg",
+    "water": "Low, Very Low",
+    "sun": "Partial Shade, Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium, Slow",
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "White, Cream",
+    "height": "13 - 39 ft"
+  },
+  {
+    "id": 85,
+    "name": "Arbutus menziesii",
+    "search_name": "Arbutus menziesii",
+    "category": "Tree",
+    "common_name": "Pacific Madrone",
+    "calscape_url": "https://calscape.org/Arbutus-menziesii-%28Pacific-Madrone%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0811_3221.jpeg",
+    "water": "Low",
+    "sun": "Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "White, Red",
+    "height": "15 - 100 ft"
+  },
+  {
+    "id": 86,
+    "name": "Arctostaphylos 'Austin Griffiths'",
+    "search_name": "Arctostaphylos Austin Griffiths",
+    "category": "Shrub",
+    "common_name": "Arroyo Cascade Manzanita",
+    "calscape_url": "https://calscape.org/Arctostaphylos-%27Arroyo-Cascade%27-%28Arroyo-Cascade-Manzanita%29",
+    "image_url": null,
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink",
+    "height": "6 - 12 in"
+  },
+  {
+    "id": 87,
+    "name": "Cercis occidentalis",
+    "search_name": "Cercis occidentalis",
+    "category": "Tree",
+    "common_name": "Western Redbud",
+    "calscape_url": "https://calscape.org/Cercis-occidentalis-%28Western-Redbud%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Cercis_occidentalis_image5.jpg",
+    "water": "Very Low, Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Red, Yellow, Pink",
+    "height": "10 - 20 ft"
+  },
+  {
+    "id": 88,
+    "name": "Fraxinus latifolia",
+    "search_name": "Fraxinus latifolia",
+    "category": "Tree",
+    "common_name": "Oregon Ash",
+    "calscape_url": "https://calscape.org/Fraxinus-latifolia-%28Oregon-Ash%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Fraxinus_latifolia_image53.jpg",
+    "water": "Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Slow",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Green",
+    "height": "35 - 82 ft"
+  },
+  {
+    "id": 89,
+    "name": "Heteromeles arbutifolia",
+    "search_name": "Heteromeles arbutifolia",
+    "category": "Tree",
+    "common_name": "Toyon",
+    "calscape_url": "https://calscape.org/Heteromeles-arbutifolia-%28Toyon%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0113_2069.jpeg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "White",
+    "height": "6 - 30 ft"
+  },
+  {
+    "id": 90,
+    "name": "Pinus contorta var. contorta",
+    "search_name": "Pinus contorta contorta",
+    "category": "Tree",
+    "common_name": "Lodgepole Pine",
+    "calscape_url": "https://calscape.org/Pinus-contorta-%28Lodgepole-Pine%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Pinus_contorta_image5.jpg",
+    "water": "Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Yellow",
+    "height": "30 - 112 ft"
+  },
+  {
+    "id": 91,
+    "name": "Pinus sabiniana",
+    "search_name": "Pinus sabiniana",
+    "category": "Tree",
+    "common_name": "Foothill Pine",
+    "calscape_url": "https://calscape.org/Pinus-sabiniana-%28Foothill-Pine%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Pinus_sabiniana_image56.jpg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow",
+    "height": "20 - 80 ft"
+  },
+  {
+    "id": 92,
+    "name": "Prunus ilicifolia",
+    "search_name": "Prunus ilicifolia",
+    "category": "Tree",
+    "common_name": "Hollyleaf Cherry",
+    "calscape_url": "https://calscape.org/Prunus-ilicifolia-%28Hollyleaf-Cherry%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Prunus_ilicifolia_image11.jpg",
+    "water": "Very Low, Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Cream, White",
+    "height": "30 - 49 ft"
+  },
+  {
+    "id": 93,
+    "name": "Quercus agrifolia",
+    "search_name": "Quercus agrifolia",
+    "category": "Tree",
+    "common_name": "Coast Live Oak",
+    "calscape_url": "https://calscape.org/Quercus-agrifolia-%28Coast-Live-Oak%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0116_2466.jpeg",
+    "water": "Very Low, Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow, Green, Cream",
+    "height": "25 - 82 ft"
+  },
+  {
+    "id": 94,
+    "name": "Quercus douglasii",
+    "search_name": "Quercus douglasii",
+    "category": "Tree",
+    "common_name": "Blue Oak",
+    "calscape_url": "https://calscape.org/Quercus-douglasii-%28Blue-Oak%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1012_1964.jpeg",
+    "water": "Low, Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow, Cream, Green",
+    "height": "16 - 82 ft"
+  },
+  {
+    "id": 95,
+    "name": "Quercus garryana",
+    "search_name": "Quercus garryana",
+    "category": "Tree",
+    "common_name": "Garry's Oak",
+    "calscape_url": "https://calscape.org/Quercus-garryana-%28Garry%27s-Oak%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1016_0058.jpeg",
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Yellow, Green, Cream",
+    "height": "20 - 90 ft"
+  },
+  {
+    "id": 96,
+    "name": "Quercus kelloggii",
+    "search_name": "Quercus kelloggii",
+    "category": "Tree",
+    "common_name": "Black Oak",
+    "calscape_url": "https://calscape.org/Quercus-kelloggii-%28Black-Oak%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0717_2469.jpeg",
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade, Deep Shade",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow, Cream, Green",
+    "height": "20 - 120 ft"
+  },
+  {
+    "id": 97,
+    "name": "Quercus lobata",
+    "search_name": "Quercus lobata",
+    "category": "Tree",
+    "common_name": "Valley Oak",
+    "calscape_url": "https://calscape.org/Quercus-lobata-%28Valley-Oak%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1210_0352.jpeg",
+    "water": "Low, Moderate",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow, Cream, Green",
+    "height": "60 - 100 ft"
+  },
+  {
+    "id": 98,
+    "name": "Quercus parvula var. shrevei",
+    "search_name": "Quercus parvula shrevei",
+    "category": "Tree",
+    "common_name": "Santa Cruz Island Oak",
+    "calscape_url": "https://calscape.org/Quercus-parvula-%28Santa-Cruz-Island-Oak%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0514_1463.jpeg",
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Cream, Green",
+    "height": "3 - 56 ft"
+  },
+  {
+    "id": 99,
+    "name": "Quercus wislizeni var. wislizeni",
+    "search_name": "Quercus wislizeni wislizeni",
+    "category": "Tree",
+    "common_name": "Interior Live Oak",
+    "calscape_url": "https://calscape.org/Quercus-wislizeni-%28Interior-Live-Oak%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Quercus_wislizeni_image50.jpg",
+    "water": "Very Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Green, Cream",
+    "height": "15 - 50 ft"
+  },
+  {
+    "id": 100,
+    "name": "Sequoia sempervirens 'Aptos Blue'",
+    "search_name": "Sequoia sempervirens",
+    "category": "Tree",
+    "common_name": "Coast Redwood",
+    "calscape_url": "https://calscape.org/Sequoia-sempervirens-%28Coast-Redwood%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Sequoia_sempervirens_image4.jpg",
+    "water": "High",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Fall",
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November"
+    ],
+    "flower_color": "Yellow, Cream",
+    "height": "60 - 380 ft"
+  },
+  {
+    "id": 101,
+    "name": "X Chiranthofremontia lenzii",
+    "search_name": "Chiranthofremontia lenzii",
+    "category": "Tree",
+    "common_name": null,
+    "calscape_url": null,
+    "image_url": null,
+    "water": null,
+    "sun": null,
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": null,
+    "height": null
+  },
+  {
+    "id": 102,
+    "name": "Abutilon palmeri",
+    "search_name": "Abutilon palmeri",
+    "category": "Shrub",
+    "common_name": "Palmer's Indian Mallow",
+    "calscape_url": "https://calscape.org/Abutilon-palmeri-%28Palmer%27s-Indian-Mallow%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0108_0949.jpeg",
+    "water": "Low, Moderate",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam",
+      "Rocky"
+    ],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Orange, Yellow",
+    "height": "3 - 8 ft"
+  },
+  {
+    "id": 103,
+    "name": "Agave ocahui",
+    "search_name": "Agave ocahui",
+    "category": "Shrub",
+    "common_name": null,
+    "calscape_url": null,
+    "image_url": null,
+    "water": null,
+    "sun": null,
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": null,
+    "height": null
+  },
+  {
+    "id": 104,
+    "name": "Amelanchier alnifolia",
+    "search_name": "Amelanchier alnifolia",
+    "category": "Shrub",
+    "common_name": "Western Serviceberry",
+    "calscape_url": "https://calscape.org/Amelanchier-alnifolia-%28Western-Serviceberry%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Amelanchier_alnifolia_image61.jpg",
+    "water": "Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "White",
+    "height": "15 - 35 ft"
+  },
+  {
+    "id": 105,
+    "name": "Amorpha californica var. napensis",
+    "search_name": "Amorpha californica napensis",
+    "category": "Shrub",
+    "common_name": "California False Indigo",
+    "calscape_url": "https://calscape.org/Amorpha-californica-%28California-False-Indigo%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Amorpha_californica_image51.jpg",
+    "water": "Low",
+    "sun": "Partial Shade",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Purple",
+    "height": "10 ft"
+  },
+  {
+    "id": 106,
+    "name": "Arctostaphylos uva ursi 'Vancouver Jade'",
+    "search_name": "Arctostaphylos uva-ursi Vancouver Jade",
+    "category": "Shrub",
+    "common_name": "Kinnikinnick",
+    "calscape_url": "https://calscape.org/Arctostaphylos-uva-ursi-%28Kinnikinnick%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1015_1852.jpeg",
+    "water": "Very Low",
+    "sun": "Partial Shade, Full Sun",
+    "soil": [
+      "Sandy",
+      "Loam",
+      "Rocky"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Purple, Pink, White",
+    "height": "2 ft"
+  },
+  {
+    "id": 107,
+    "name": "Arctostaphylos 'Lake Sonoma Pink'",
+    "search_name": "Arctostaphylos Lake Sonoma Pink",
+    "category": "Shrub",
+    "common_name": "Arroyo Cascade Manzanita",
+    "calscape_url": "https://calscape.org/Arctostaphylos-%27Arroyo-Cascade%27-%28Arroyo-Cascade-Manzanita%29",
+    "image_url": null,
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink",
+    "height": "6 - 12 in"
+  },
+  {
+    "id": 108,
+    "name": "Arctostaphylos 'Dr. Hurd'",
+    "search_name": "Arctostaphylos Dr Hurd",
+    "category": "Shrub",
+    "common_name": "Arroyo Cascade Manzanita",
+    "calscape_url": "https://calscape.org/Arctostaphylos-%27Arroyo-Cascade%27-%28Arroyo-Cascade-Manzanita%29",
+    "image_url": null,
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink",
+    "height": "6 - 12 in"
+  },
+  {
+    "id": 109,
+    "name": "Arctostaphylos 'Emerald Carpet'",
+    "search_name": "Arctostaphylos Emerald Carpet",
+    "category": "Shrub",
+    "common_name": "Arroyo Cascade Manzanita",
+    "calscape_url": "https://calscape.org/Arctostaphylos-%27Arroyo-Cascade%27-%28Arroyo-Cascade-Manzanita%29",
+    "image_url": null,
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink",
+    "height": "6 - 12 in"
+  },
+  {
+    "id": 110,
+    "name": "Arctostaphylos 'John Dourley'",
+    "search_name": "Arctostaphylos John Dourley",
+    "category": "Shrub",
+    "common_name": "Arroyo Cascade Manzanita",
+    "calscape_url": "https://calscape.org/Arctostaphylos-%27Arroyo-Cascade%27-%28Arroyo-Cascade-Manzanita%29",
+    "image_url": null,
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink",
+    "height": "6 - 12 in"
+  },
+  {
+    "id": 111,
+    "name": "Arctostaphylos 'Pacific Mist'",
+    "search_name": "Arctostaphylos Pacific Mist",
+    "category": "Shrub",
+    "common_name": "Arroyo Cascade Manzanita",
+    "calscape_url": "https://calscape.org/Arctostaphylos-%27Arroyo-Cascade%27-%28Arroyo-Cascade-Manzanita%29",
+    "image_url": null,
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink",
+    "height": "6 - 12 in"
+  },
+  {
+    "id": 112,
+    "name": "Arctostaphylos 'St. Helena'",
+    "search_name": "Arctostaphylos St Helena",
+    "category": "Shrub",
+    "common_name": "Arroyo Cascade Manzanita",
+    "calscape_url": "https://calscape.org/Arctostaphylos-%27Arroyo-Cascade%27-%28Arroyo-Cascade-Manzanita%29",
+    "image_url": null,
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink",
+    "height": "6 - 12 in"
+  },
+  {
+    "id": 113,
+    "name": "Arctostaphylos 'Sunset'",
+    "search_name": "Arctostaphylos Sunset",
+    "category": "Shrub",
+    "common_name": "Arroyo Cascade Manzanita",
+    "calscape_url": "https://calscape.org/Arctostaphylos-%27Arroyo-Cascade%27-%28Arroyo-Cascade-Manzanita%29",
+    "image_url": null,
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink",
+    "height": "6 - 12 in"
+  },
+  {
+    "id": 114,
+    "name": "Arctostaphylos densiflora 'Howard McMinn'",
+    "search_name": "Arctostaphylos densiflora Howard McMinn",
+    "category": "Shrub",
+    "common_name": "Howard McMinn Manzanita",
+    "calscape_url": "https://calscape.org/Arctostaphylos-densiflora-%27Howard-McMinn%27-%28Howard-McMinn-Manzanita%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Arctostaphylos_Howard_McMinn_image_6.jpg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "White, Pink",
+    "height": "5 - 7 ft"
+  },
+  {
+    "id": 115,
+    "name": "Arctostaphylos densiflora 'Sentinel'",
+    "search_name": "Arctostaphylos densiflora Sentinel",
+    "category": "Shrub",
+    "common_name": "Howard McMinn Manzanita",
+    "calscape_url": "https://calscape.org/Arctostaphylos-densiflora-%27Howard-McMinn%27-%28Howard-McMinn-Manzanita%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Arctostaphylos_Howard_McMinn_image_6.jpg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "White, Pink",
+    "height": "5 - 7 ft"
+  },
+  {
+    "id": 116,
+    "name": "Arctostaphylos edmundsii 'Carmel Sur'",
+    "search_name": "Arctostaphylos edmundsii Carmel Sur",
+    "category": "Shrub",
+    "common_name": "Little Sur Manzanita",
+    "calscape_url": "https://calscape.org/Arctostaphylos-edmundsii-%28Little-Sur-Manzanita%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Arctostaphylos_edmundsii_image1.jpg",
+    "water": "Very Low",
+    "sun": "Partial Shade, Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink, White, Red",
+    "height": "3 - 48 in"
+  },
+  {
+    "id": 117,
+    "name": "Arctostaphylos edmundsii 'Bert Johnson'",
+    "search_name": "Arctostaphylos edmundsii Bert Johnson",
+    "category": "Shrub",
+    "common_name": "Little Sur Manzanita",
+    "calscape_url": "https://calscape.org/Arctostaphylos-edmundsii-%28Little-Sur-Manzanita%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Arctostaphylos_edmundsii_image1.jpg",
+    "water": "Very Low",
+    "sun": "Partial Shade, Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink, White, Red",
+    "height": "3 - 48 in"
+  },
+  {
+    "id": 118,
+    "name": "Arctostaphylos pajaroensis",
+    "search_name": "Arctostaphylos pajaroensis",
+    "category": "Shrub",
+    "common_name": "Pajaro Manzanita",
+    "calscape_url": "https://calscape.org/Arctostaphylos-pajaroensis-%28Pajaro-Manzanita%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Arctostaphylos_pajaroensis_image5.jpg",
+    "water": "Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Clay"
+    ],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Winter",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink, White",
+    "height": "3 - 15 ft"
+  },
+  {
+    "id": 119,
+    "name": "Arctostaphylos Point St. George",
+    "search_name": "Arctostaphylos Point St George",
+    "category": "Shrub",
+    "common_name": null,
+    "calscape_url": null,
+    "image_url": null,
+    "water": null,
+    "sun": null,
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": null,
+    "height": null
+  },
+  {
+    "id": 120,
+    "name": "Artemisia 'Montara'",
+    "search_name": "Artemisia Montara",
+    "category": "Shrub",
+    "common_name": "Low Sagebrush",
+    "calscape_url": "https://calscape.org/Artemisia-arbuscula-%28Low-Sagebrush%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Artemisia_arbuscula_image50.jpg",
+    "water": "Low, Moderate",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "White, Cream, Yellow",
+    "height": "1 - 2 ft"
+  },
+  {
+    "id": 121,
+    "name": "Artemisia californica 'Canyon Grey'",
+    "search_name": "Artemisia californica Canyon Grey",
+    "category": "Shrub",
+    "common_name": "California Sagebrush",
+    "calscape_url": "https://calscape.org/Artemisia-californica-%28California-Sagebrush%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1109_0380.jpeg",
+    "water": "Low, Very Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring",
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November"
+    ],
+    "flower_color": "Cream, White, Yellow",
+    "height": "1 - 8 ft"
+  },
+  {
+    "id": 122,
+    "name": "Baccharis 'Twin Peaks II'",
+    "search_name": "Baccharis Twin Peaks",
+    "category": "Shrub",
+    "common_name": "Centennial Desert Broom",
+    "calscape_url": "https://calscape.org/Baccharis-%27Centennial%27-%28Centennial-Desert-Broom%29",
+    "image_url": null,
+    "water": "Low, Very Low",
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November"
+    ],
+    "flower_color": "Cream",
+    "height": "2 - 3 ft"
+  },
+  {
+    "id": 123,
+    "name": "Baccharis pilularis",
+    "search_name": "Baccharis pilularis",
+    "category": "Shrub",
+    "common_name": "Coyote Bush",
+    "calscape_url": "https://calscape.org/Baccharis-pilularis-%28Coyote-Bush%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Baccharis_pilularis_image21.jpg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Winter",
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow, Cream, White",
+    "height": "2 - 10 ft"
+  },
+  {
+    "id": 124,
+    "name": "Berberis aquifolium",
+    "search_name": "Berberis aquifolium",
+    "category": "Shrub",
+    "common_name": "Tall Oregon Grape",
+    "calscape_url": "https://calscape.org/Berberis-aquifolium-%28Tall-Oregon-Grape%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Berberis_aquifolium_image_9.jpg",
+    "water": "Moderate",
+    "sun": "Full Sun, Partial Shade, Deep Shade",
+    "soil": [],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow",
+    "height": "4 - 7 ft"
+  },
+  {
+    "id": 125,
+    "name": "Berberis aquifolium var. repens",
+    "search_name": "Berberis aquifolium repens",
+    "category": "Shrub",
+    "common_name": "Tall Oregon Grape",
+    "calscape_url": "https://calscape.org/Berberis-aquifolium-%28Tall-Oregon-Grape%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Berberis_aquifolium_image_9.jpg",
+    "water": "Moderate",
+    "sun": "Full Sun, Partial Shade, Deep Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow",
+    "height": "4 - 7 ft"
+  },
+  {
+    "id": 126,
+    "name": "Calycanthus occidentalis",
+    "search_name": "Calycanthus occidentalis",
+    "category": "Shrub",
+    "common_name": "Spice Bush",
+    "calscape_url": "https://calscape.org/Calycanthus-occidentalis-%28Spice-Bush%29",
+    "image_url": null,
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Slow",
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Red, Purple, Brown",
+    "height": "3 - 13 ft"
+  },
+  {
+    "id": 127,
+    "name": "Ceanothus 'Dark Star'",
+    "search_name": "Ceanothus Dark Star",
+    "category": "Shrub",
+    "common_name": "Berkeley Skies California Lilac",
+    "calscape_url": "https://calscape.org/Ceanothus-%27Berkeley-Skies%27-%28Berkeley-Skies-Ca-Lilac%29",
+    "image_url": null,
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter"
+    ],
+    "bloom_months": [
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Blue",
+    "height": "10 - 15 ft"
+  },
+  {
+    "id": 128,
+    "name": "Ceanothus 'Ray Hartman'",
+    "search_name": "Ceanothus Ray Hartman",
+    "category": "Shrub",
+    "common_name": "Berkeley Skies California Lilac",
+    "calscape_url": "https://calscape.org/Ceanothus-%27Berkeley-Skies%27-%28Berkeley-Skies-Ca-Lilac%29",
+    "image_url": null,
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter"
+    ],
+    "bloom_months": [
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Blue",
+    "height": "10 - 15 ft"
+  },
+  {
+    "id": 129,
+    "name": "Ceanothus 'Valley Violet'",
+    "search_name": "Ceanothus Valley Violet",
+    "category": "Shrub",
+    "common_name": "Berkeley Skies California Lilac",
+    "calscape_url": "https://calscape.org/Ceanothus-%27Berkeley-Skies%27-%28Berkeley-Skies-Ca-Lilac%29",
+    "image_url": null,
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter"
+    ],
+    "bloom_months": [
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Blue",
+    "height": "10 - 15 ft"
+  },
+  {
+    "id": 130,
+    "name": "Ceanothus cuneatus",
+    "search_name": "Ceanothus cuneatus",
+    "category": "Shrub",
+    "common_name": "Buckbrush",
+    "calscape_url": "https://calscape.org/Ceanothus-cuneatus-%28Buck-Brush%29",
+    "image_url": null,
+    "water": "Very Low, Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Summer",
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "White",
+    "height": "5 - 12 ft"
+  },
+  {
+    "id": 131,
+    "name": "Ceanothus gloriosus porrectus",
+    "search_name": "Ceanothus gloriosus porrectus",
+    "category": "Shrub",
+    "common_name": "Point Reyes Ceanothus",
+    "calscape_url": "https://calscape.org/Ceanothus-gloriosus-%28Point-Reyes-Ceanothus%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Ceanothus_gloriosus_image2.jpg",
+    "water": "Very Low",
+    "sun": "Partial Shade",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Blue, Purple, Pink, Lavender",
+    "height": "3 - 7 ft"
+  },
+  {
+    "id": 132,
+    "name": "Ceanothus griseus 'Diamond Heights'",
+    "search_name": "Ceanothus griseus Diamond Heights",
+    "category": "Shrub",
+    "common_name": "Luis Edmunds Mountain Lilac",
+    "calscape_url": "https://calscape.org/Ceanothus-griseus-%27Louis-Edmunds%27-%28Luis-Edmunds-Mountain-Lilac%29",
+    "image_url": null,
+    "water": "Low",
+    "sun": null,
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": null,
+    "height": "6 - 10 ft"
+  },
+  {
+    "id": 133,
+    "name": "Ceanothus hearstiorum",
+    "search_name": "Ceanothus hearstiorum",
+    "category": "Shrub",
+    "common_name": "Hearst's Ceanothus",
+    "calscape_url": "https://calscape.org/Ceanothus-hearstiorum-%28Hearst%27s-Ceanothus%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Ceanothus_hearstiorum_image52.jpg",
+    "water": "Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Rocky"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Winter",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Blue, Lavender",
+    "height": "2 - 12 in"
+  },
+  {
+    "id": 134,
+    "name": "Ceanothus impressus var. nipomensis",
+    "search_name": "Ceanothus impressus nipomensis",
+    "category": "Shrub",
+    "common_name": "Santa Barbara Ceanothus",
+    "calscape_url": "https://calscape.org/Ceanothus-impressus-%28Santa-Barbara-Ceanothus%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Ceanothus_impressus_image2.jpg",
+    "water": "Very Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Blue",
+    "height": "4 - 6 ft"
+  },
+  {
+    "id": 135,
+    "name": "Ceanothus thyrsiflorus v. griseus",
+    "search_name": "Ceanothus thyrsiflorus griseus",
+    "category": "Shrub",
+    "common_name": "Blueblossom Ceanothus",
+    "calscape_url": "https://calscape.org/Ceanothus-thyrsiflorus-%28Blueblossom-Ceanothus%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1216_0997.jpeg",
+    "water": "Low",
+    "sun": "Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Blue, White",
+    "height": "2 - 30 ft"
+  },
+  {
+    "id": 136,
+    "name": "Ceanothus x Xera Azul",
+    "search_name": "Ceanothus Xera Azul",
+    "category": "Shrub",
+    "common_name": null,
+    "calscape_url": null,
+    "image_url": null,
+    "water": null,
+    "sun": null,
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": null,
+    "height": null
+  },
+  {
+    "id": 137,
+    "name": "Ceanothus 'Frosty Blue'",
+    "search_name": "Ceanothus Frosty Blue",
+    "category": "Shrub",
+    "common_name": "Berkeley Skies California Lilac",
+    "calscape_url": "https://calscape.org/Ceanothus-%27Berkeley-Skies%27-%28Berkeley-Skies-Ca-Lilac%29",
+    "image_url": null,
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter"
+    ],
+    "bloom_months": [
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Blue",
+    "height": "10 - 15 ft"
+  },
+  {
+    "id": 138,
+    "name": "Cercocarpus ledifolius",
+    "search_name": "Cercocarpus ledifolius",
+    "category": "Shrub",
+    "common_name": "Curl Leaf Mountain Mahogany",
+    "calscape_url": "https://calscape.org/Cercocarpus-ledifolius-%28Curl-Leaf-Mountain-Mahogany%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Cercocarpus_ledifolius_image_21.jpg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Loam",
+      "Rocky"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow, Cream, White",
+    "height": "7 - 33 ft"
+  },
+  {
+    "id": 139,
+    "name": "Cornus glabrata",
+    "search_name": "Cornus glabrata",
+    "category": "Shrub",
+    "common_name": "Brown Dogwood",
+    "calscape_url": "https://calscape.org/Cornus-glabrata-%28Brown-Dogwood%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/1338_3152_3388_0049.jpeg",
+    "water": "High, Moderate",
+    "sun": "Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "White, Red",
+    "height": "5 - 20 ft"
+  },
+  {
+    "id": 140,
+    "name": "Corylus cornuta var. californica",
+    "search_name": "Corylus cornuta californica",
+    "category": "Shrub",
+    "common_name": "Beaked Hazelnut",
+    "calscape_url": "https://calscape.org/Corylus-cornuta-%28Beaked-Hazelnut%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Corylus_cornuta_image50.jpg",
+    "water": "Low",
+    "sun": "Partial Shade, Deep Shade",
+    "soil": [
+      "Loam"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Red, Yellow",
+    "height": "5 - 26 ft"
+  },
+  {
+    "id": 141,
+    "name": "Dendromecon rigida",
+    "search_name": "Dendromecon rigida",
+    "category": "Shrub",
+    "common_name": "Bush Poppy",
+    "calscape_url": "https://calscape.org/Dendromecon-rigida-%28Bush-Poppy%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0112_1308.jpeg",
+    "water": "Very Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Winter",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow",
+    "height": "3 - 10 ft"
+  },
+  {
+    "id": 142,
+    "name": "Diplacus aurantiacus",
+    "search_name": "Diplacus aurantiacus",
+    "category": "Shrub",
+    "common_name": "Bush Monkey Flower",
+    "calscape_url": "https://calscape.org/Diplacus-aurantiacus-%28Bush-Monkey-Flower%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0516_1347.jpeg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Summer",
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Red, Orange, Yellow, White",
+    "height": "4 - 5 ft"
+  },
+  {
+    "id": 143,
+    "name": "Eriogonum fasciculatum",
+    "search_name": "Eriogonum fasciculatum",
+    "category": "Shrub",
+    "common_name": "California Buckwheat",
+    "calscape_url": "https://calscape.org/Eriogonum-fasciculatum-%28California-Buckwheat%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Eriogonum_fasciculatum_image35.jpg",
+    "water": "Low, Very Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Summer",
+      "Spring",
+      "Fall"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November"
+    ],
+    "flower_color": "Yellow, Cream, Pink, White",
+    "height": "1 - 7 ft"
+  },
+  {
+    "id": 144,
+    "name": "Frangula 'Eve Case'",
+    "search_name": "Frangula Eve Case",
+    "category": "Shrub",
+    "common_name": "Coffeeberry",
+    "calscape_url": "https://calscape.org/Frangula-californica-%28Coffeeberry%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0912_0515.jpeg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Green, Cream, White",
+    "height": "6 - 15 ft"
+  },
+  {
+    "id": 145,
+    "name": "Frangula californica",
+    "search_name": "Frangula californica",
+    "category": "Shrub",
+    "common_name": "Coffeeberry",
+    "calscape_url": "https://calscape.org/Frangula-californica-%28Coffeeberry%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0912_0515.jpeg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Green, Cream, White",
+    "height": "6 - 15 ft"
+  },
+  {
+    "id": 146,
+    "name": "Frangula californica ssp. occidentalis",
+    "search_name": "Frangula californica occidentalis",
+    "category": "Shrub",
+    "common_name": "Coffeeberry",
+    "calscape_url": "https://calscape.org/Frangula-californica-%28Coffeeberry%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0912_0515.jpeg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Green, Cream, White",
+    "height": "6 - 15 ft"
+  },
+  {
+    "id": 147,
+    "name": "Frangula californica ssp. tomentella",
+    "search_name": "Frangula californica tomentella",
+    "category": "Shrub",
+    "common_name": "Coffeeberry",
+    "calscape_url": "https://calscape.org/Frangula-californica-%28Coffeeberry%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0912_0515.jpeg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Green, Cream, White",
+    "height": "6 - 15 ft"
+  },
+  {
+    "id": 148,
+    "name": "Frangula purshiana",
+    "search_name": "Frangula purshiana",
+    "category": "Shrub",
+    "common_name": "Cascara Sagrada",
+    "calscape_url": "https://calscape.org/Frangula-purshiana-%28Cascara-Sagrada%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Frangula_purshiana_image50.jpg",
+    "water": "Low",
+    "sun": "Partial Shade, Full Sun",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow, Standing",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "White, Green, Yellow",
+    "height": "20 - 49 ft"
+  },
+  {
+    "id": 149,
+    "name": "Fremontodendron 'Ken Taylor'",
+    "search_name": "Fremontodendron Ken Taylor",
+    "category": "Shrub",
+    "common_name": "Butano Ridge Flannelbush",
+    "calscape_url": "https://calscape.org/Fremontodendron-%27Butano-Ridge%27-%28Butano-Ridge-Flannelbush%29",
+    "image_url": null,
+    "water": "Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Yellow",
+    "height": "8 - 10 ft"
+  },
+  {
+    "id": 150,
+    "name": "Fremontodendron californicum",
+    "search_name": "Fremontodendron californicum",
+    "category": "Shrub",
+    "common_name": "Flannel Bush",
+    "calscape_url": "https://calscape.org/Fremontodendron-californicum-%28Flannel-Bush%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Fremontodendron_californicum_image_86.jpg",
+    "water": "Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Loam",
+      "Rocky"
+    ],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Orange, Yellow",
+    "height": "6 - 20 ft"
+  },
+  {
+    "id": 151,
+    "name": "Gambelia speciosa",
+    "search_name": "Gambelia speciosa",
+    "category": "Shrub",
+    "common_name": "Island Snapdragon",
+    "calscape_url": "https://calscape.org/Gambelia-speciosa-%28Island-Snapdragon%29",
+    "image_url": null,
+    "water": "Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Clay",
+      "Rocky"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Red",
+    "height": "1 - 3 ft"
+  },
+  {
+    "id": 152,
+    "name": "Garrya congdonii",
+    "search_name": "Garrya congdonii",
+    "category": "Shrub",
+    "common_name": "Interior Silktassel",
+    "calscape_url": "https://calscape.org/Garrya-congdonii-%28Interior-Silktassel%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1208_3266.jpeg",
+    "water": null,
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "White, Cream, Green",
+    "height": "10 - 13 ft"
+  },
+  {
+    "id": 153,
+    "name": "Garrya elliptica",
+    "search_name": "Garrya elliptica",
+    "category": "Shrub",
+    "common_name": "Coast Silktassel",
+    "calscape_url": "https://calscape.org/Garrya-elliptica-%28Coast-Silktassel%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0114_2138.jpeg",
+    "water": "Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Clay",
+      "Rocky"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Winter"
+    ],
+    "bloom_months": [
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Green, Cream, White",
+    "height": "6 - 16 ft"
+  },
+  {
+    "id": 154,
+    "name": "Lonicera involucrata var. ledebourii",
+    "search_name": "Lonicera involucrata ledebourii",
+    "category": "Shrub",
+    "common_name": "Black Twinberry",
+    "calscape_url": "https://calscape.org/Lonicera-involucrata-%28Black-Twinberry%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Lonicera_involucrata_image63.jpg",
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Red, Orange, Yellow",
+    "height": "2 - 16 ft"
+  },
+  {
+    "id": 155,
+    "name": "Lupinus albifrons var. albifrons",
+    "search_name": "Lupinus albifrons albifrons",
+    "category": "Shrub",
+    "common_name": "Silver Lupine",
+    "calscape_url": "https://calscape.org/Lupinus-albifrons-%28Silver-Lupine%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Lupinus_albifrons_image_10.jpg",
+    "water": "Low, Very Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Rocky"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Blue, Lavender, Purple",
+    "height": "3 - 5 ft"
+  },
+  {
+    "id": 156,
+    "name": "Malacothamnus fasciculatus",
+    "search_name": "Malacothamnus fasciculatus",
+    "category": "Shrub",
+    "common_name": "Chaparral Mallow",
+    "calscape_url": "https://calscape.org/Malacothamnus-fasciculatus-%28Chaparral-Mallow%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0617_1171.jpeg",
+    "water": "Low, Very Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Pink",
+    "height": "3 - 16 ft"
+  },
+  {
+    "id": 157,
+    "name": "Physocarpus capitatus",
+    "search_name": "Physocarpus capitatus",
+    "category": "Shrub",
+    "common_name": "Pacific Ninebark",
+    "calscape_url": "https://calscape.org/Physocarpus-capitatus-%28Pacific-Ninebark%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0513_2581.jpeg",
+    "water": "Low, Moderate",
+    "sun": "Deep Shade, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "White, Red",
+    "height": "3 - 8 ft"
+  },
+  {
+    "id": 158,
+    "name": "Quercus durata",
+    "search_name": "Quercus durata",
+    "category": "Shrub",
+    "common_name": "Leather Oak",
+    "calscape_url": "https://calscape.org/Quercus-durata-%28Leather-Oak%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Quercus_durata_image3.jpg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Green, Cream",
+    "height": "3 - 12 ft"
+  },
+  {
+    "id": 159,
+    "name": "Quercus vaccinianum",
+    "search_name": "Quercus vacciniifolia",
+    "category": "Shrub",
+    "common_name": "Huckleberry Oak",
+    "calscape_url": "https://calscape.org/Quercus-vacciniifolia-%28Huckleberry-Oak%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Quercus_vacciniifolia_image1.jpg",
+    "water": "Low",
+    "sun": "Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow, Cream, Green",
+    "height": "4 - 5 ft"
+  },
+  {
+    "id": 160,
+    "name": "Rhamnus ilicifolia",
+    "search_name": "Rhamnus ilicifolia",
+    "category": "Shrub",
+    "common_name": "Hollyleaf Redberry",
+    "calscape_url": "https://calscape.org/Rhamnus-ilicifolia-%28Hollyleaf-Redberry%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Rhamnus_ilicifolia_image_26.jpg",
+    "water": "Low, Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Rocky"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Winter",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow, Cream",
+    "height": "1 - 9 ft"
+  },
+  {
+    "id": 161,
+    "name": "Rhododendron occidentale",
+    "search_name": "Rhododendron occidentale",
+    "category": "Shrub",
+    "common_name": "Western Azalea",
+    "calscape_url": "https://calscape.org/Rhododendron-occidentale-%28Western-Azalea%29",
+    "image_url": null,
+    "water": "High, Moderate",
+    "sun": "Partial Shade",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Slow",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "White, Pink",
+    "height": "6 - 16 ft"
+  },
+  {
+    "id": 162,
+    "name": "Rhus integrifolia",
+    "search_name": "Rhus integrifolia",
+    "category": "Shrub",
+    "common_name": "Lemonade Berry",
+    "calscape_url": "https://calscape.org/Rhus-integrifolia-%28Lemonade-Berry%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0213_0409.jpeg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink, White",
+    "height": "3 - 30 ft"
+  },
+  {
+    "id": 163,
+    "name": "Ribes divaricatum",
+    "search_name": "Ribes divaricatum",
+    "category": "Shrub",
+    "common_name": "Spreading Gooseberry",
+    "calscape_url": "https://calscape.org/Ribes-divaricatum-%28Spreading-Gooseberry%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Ribes_divaricatum_image60.jpg",
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Loam"
+    ],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Red, Pink, Purple, Green",
+    "height": "6 - 11 ft"
+  },
+  {
+    "id": 164,
+    "name": "Ribes malvaceum",
+    "search_name": "Ribes malvaceum",
+    "category": "Shrub",
+    "common_name": "Chaparral Currant",
+    "calscape_url": "https://calscape.org/Ribes-malvaceum-%28Chaparral-Currant%29",
+    "image_url": null,
+    "water": "Low, Very Low",
+    "sun": "Partial Shade, Full Sun",
+    "soil": [],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Winter",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Pink, Purple",
+    "height": "5 - 8 ft"
+  },
+  {
+    "id": 165,
+    "name": "Ribes menziesii",
+    "search_name": "Ribes menziesii",
+    "category": "Shrub",
+    "common_name": "Canyon Gooseberry",
+    "calscape_url": "https://calscape.org/Ribes-menziesii-%28Canyon-Gooseberry%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Ribes_menziesii_image1.jpg",
+    "water": "Low, Very Low",
+    "sun": "Deep Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Winter",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Red, Pink, White, Purple",
+    "height": "7 - 10 ft"
+  },
+  {
+    "id": 166,
+    "name": "Ribes sanguineum",
+    "search_name": "Ribes sanguineum",
+    "category": "Shrub",
+    "common_name": "Red Flowering Currant",
+    "calscape_url": "https://calscape.org/Ribes-sanguineum-%28Red-Flowering-Currant%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Ribes_sanguineum_image56.jpg",
+    "water": "Low",
+    "sun": "Partial Shade",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Red, Pink",
+    "height": "6 - 13 ft"
+  },
+  {
+    "id": 167,
+    "name": "Romneya coulteri",
+    "search_name": "Romneya coulteri",
+    "category": "Shrub",
+    "common_name": "Coulter's Matilija Poppy",
+    "calscape_url": "https://calscape.org/Romneya-coulteri-%28Coulter%27s-Matilija-Poppy%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Romneya_coulteri_image6.jpg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Loam",
+      "Rocky"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Yellow, White",
+    "height": "7 - 10 ft"
+  },
+  {
+    "id": 168,
+    "name": "Rosa californica",
+    "search_name": "Rosa californica",
+    "category": "Shrub",
+    "common_name": "California Wildrose",
+    "calscape_url": "https://calscape.org/Rosa-californica-%28California-Wildrose%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/6666_6666_0713_0084.jpeg",
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade, Deep Shade",
+    "soil": [
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium, Slow",
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Red, Pink, White",
+    "height": "8 - 10 ft"
+  },
+  {
+    "id": 169,
+    "name": "Rosa nutkana",
+    "search_name": "Rosa nutkana",
+    "category": "Shrub",
+    "common_name": "Nootka Rose",
+    "calscape_url": "https://calscape.org/Rosa-nutkana-%28Nootka-Rose%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Rosa_nutkana_image51.jpg",
+    "water": "Low, Moderate, High",
+    "sun": "Full Sun, Partial Shade, Deep Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Red, Pink",
+    "height": "6 - 10 ft"
+  },
+  {
+    "id": 170,
+    "name": "Rosa woodsii",
+    "search_name": "Rosa woodsii",
+    "category": "Shrub",
+    "common_name": "Woods' Rose",
+    "calscape_url": "https://calscape.org/Rosa-woodsii-%28Woods%27-Rose%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Rosa_woodsii_image2.jpg",
+    "water": "Moderate, High",
+    "sun": "Partial Shade, Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium, Slow",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Red, Pink",
+    "height": "3 - 9 ft"
+  },
+  {
+    "id": 171,
+    "name": "Rubus leucodermis",
+    "search_name": "Rubus leucodermis",
+    "category": "Shrub",
+    "common_name": "Western Raspberry",
+    "calscape_url": "https://calscape.org/Rubus-leucodermis-%28Western-Raspberry%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Rubus_leucodermis_image54.jpg",
+    "water": "Moderate, High",
+    "sun": "Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "White, Purple, Red, Blue, Black",
+    "height": "1 - 7 ft"
+  },
+  {
+    "id": 172,
+    "name": "Rubus parviflorus",
+    "search_name": "Rubus parviflorus",
+    "category": "Shrub",
+    "common_name": "Thimbleberry",
+    "calscape_url": "https://calscape.org/Rubus-parviflorus-%28Thimbleberry%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_1111_2222_0613.jpeg",
+    "water": "Low, Moderate",
+    "sun": "Partial Shade",
+    "soil": [
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "White, Yellow",
+    "height": "4 - 8 ft"
+  },
+  {
+    "id": 173,
+    "name": "Rubus ursinus",
+    "search_name": "Rubus ursinus",
+    "category": "Shrub",
+    "common_name": "California Blackberry",
+    "calscape_url": "https://calscape.org/Rubus-ursinus-%28California-Blackberry%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1207_0642.jpeg",
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade, Deep Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "White",
+    "height": "2 - 6 ft"
+  },
+  {
+    "id": 174,
+    "name": "Salix exigua",
+    "search_name": "Salix exigua",
+    "category": "Shrub",
+    "common_name": "Sandbar Willow",
+    "calscape_url": "https://calscape.org/Salix-exigua-%28Sandbar-Willow%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Salix_exigua_image2.jpg",
+    "water": "High",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Slow, Standing",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow, White",
+    "height": "10 - 23 ft"
+  },
+  {
+    "id": 175,
+    "name": "Salvia apiana",
+    "search_name": "Salvia apiana",
+    "category": "Shrub",
+    "common_name": "White Sage",
+    "calscape_url": "https://calscape.org/Salvia-apiana-%28White-Sage%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Salvia_apiana_image_34.jpg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Summer",
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "White",
+    "height": "3 - 5 ft"
+  },
+  {
+    "id": 176,
+    "name": "Salvia leucophylla",
+    "search_name": "Salvia leucophylla",
+    "category": "Shrub",
+    "common_name": "Bee's Bliss Sage",
+    "calscape_url": "https://calscape.org/Salvia-%27Bee%27s-Bliss%27-%28Bee%27s-Bliss-Sage%29",
+    "image_url": null,
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Lavender",
+    "height": "2 ft"
+  },
+  {
+    "id": 177,
+    "name": "Salvia sonomensis 'Dara's Choice'",
+    "search_name": "Salvia sonomensis",
+    "category": "Shrub",
+    "common_name": "Bee's Bliss Sage",
+    "calscape_url": "https://calscape.org/Salvia-%27Bee%27s-Bliss%27-%28Bee%27s-Bliss-Sage%29",
+    "image_url": null,
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Lavender",
+    "height": "2 ft"
+  },
+  {
+    "id": 178,
+    "name": "Sambucus nigra ssp caerulea",
+    "search_name": "Sambucus nigra caerulea",
+    "category": "Shrub",
+    "common_name": "Blue Elderberry",
+    "calscape_url": "https://calscape.org/Sambucus-mexicana-%28Blue-Elderberry%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0804_0212.jpeg",
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade, Deep Shade",
+    "soil": [
+      "Clay"
+    ],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Yellow, Purple, Cream",
+    "height": "20 - 30 ft"
+  },
+  {
+    "id": 179,
+    "name": "Sambucus racemosa",
+    "search_name": "Sambucus racemosa",
+    "category": "Shrub",
+    "common_name": "Red Elderberry",
+    "calscape_url": "https://calscape.org/Sambucus-racemosa-%28Red-Elderberry%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0210_0658.jpeg",
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "White, Yellow, Cream",
+    "height": "7 - 20 ft"
+  },
+  {
+    "id": 180,
+    "name": "Symphoricarpos albus var. laevigatus",
+    "search_name": "Symphoricarpos albus",
+    "category": "Shrub",
+    "common_name": "Common Snowberry",
+    "calscape_url": "https://calscape.org/Symphoricarpos-albus-%28Common-Snowberry%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Symphoricarpos_albus_image55.jpg",
+    "water": "Low",
+    "sun": "Partial Shade, Deep Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Pink, White",
+    "height": "3 - 6 ft"
+  },
+  {
+    "id": 181,
+    "name": "Clematis lasiantha",
+    "search_name": "Clematis lasiantha",
+    "category": "Vine",
+    "common_name": "Chaparral Clematis",
+    "calscape_url": "https://calscape.org/Clematis-lasiantha-%28Chaparral-Clematis%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Clematis_lasiantha_image9.jpg",
+    "water": "Very Low, Low",
+    "sun": "Full Sun, Partial Shade, Deep Shade",
+    "soil": [
+      "Sandy",
+      "Clay"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Cream, White",
+    "height": "15 ft"
+  },
+  {
+    "id": 182,
+    "name": "Clematis ligusticifolia",
+    "search_name": "Clematis ligusticifolia",
+    "category": "Vine",
+    "common_name": "Virgin's Bower",
+    "calscape_url": "https://calscape.org/Clematis-ligusticifolia-%28Virgin%27s-Bower%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Clematis_ligusticifolia_image1.jpg",
+    "water": "Low, Moderate",
+    "sun": "Partial Shade, Deep Shade",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Summer"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Cream, White",
+    "height": "1 - 30 ft"
+  },
+  {
+    "id": 183,
+    "name": "Lonicera hispidula",
+    "search_name": "Lonicera hispidula",
+    "category": "Vine",
+    "common_name": "Pink Honeysuckle",
+    "calscape_url": "https://calscape.org/Lonicera-hispidula-%28Pink-Honeysuckle%29-2",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0717_0763.jpeg",
+    "water": "Very Low, Low",
+    "sun": "Partial Shade",
+    "soil": [
+      "Clay"
+    ],
+    "soil_drainage": "Medium, Slow",
+    "bloom_seasons": [
+      "Summer",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Pink",
+    "height": "4 ft"
+  },
+  {
+    "id": 184,
+    "name": "Vitis californica 'Roger's Red'",
+    "search_name": "Vitis californica",
+    "category": "Vine",
+    "common_name": "Roger's Red Grape",
+    "calscape_url": "https://calscape.org/Vitis-%27Roger%27s-Red%27-%28Roger%27s-Red-Grape%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Vitis_'Roger's_Red'_image_4.jpg",
+    "water": "Low, Moderate",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Yellow",
+    "height": "20 - 40 ft"
+  },
+  {
+    "id": 185,
+    "name": "Brodiaea californica 'Babylon'",
+    "search_name": "Brodiaea californica",
+    "category": "Bulb",
+    "common_name": "California Brodiaea",
+    "calscape_url": "https://calscape.org/Brodiaea-californica-%28California-Brodiaea%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Brodiaea_californica_image52.jpg",
+    "water": "Low, Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Clay",
+      "Rocky"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Blue, Lavender, Purple",
+    "height": "8 - 28 in"
+  },
+  {
+    "id": 186,
+    "name": "Brodiaea coronaria",
+    "search_name": "Brodiaea coronaria",
+    "category": "Bulb",
+    "common_name": "Early Harvest Brodiaea",
+    "calscape_url": "https://calscape.org/Brodiaea-coronaria-%28Early-Harvest-Brodiaea%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Brodiaea_coronaria_image54.jpg",
+    "water": "Low, Very Low",
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Blue, Lavender, Purple",
+    "height": "10 in"
+  },
+  {
+    "id": 187,
+    "name": "Camassia quamash",
+    "search_name": "Camassia quamash",
+    "category": "Bulb",
+    "common_name": "Suksdorf's Large Camas",
+    "calscape_url": "https://calscape.org/Camassia-leichtlinii-ssp.-suksdorfii-%28Suksdorf%27s-Large-Camas%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1208_0811.jpeg",
+    "water": null,
+    "sun": "Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": null,
+    "height": null
+  },
+  {
+    "id": 188,
+    "name": "Dichelostemma congestum",
+    "search_name": "Dichelostemma congestum",
+    "category": "Bulb",
+    "common_name": "Ookow",
+    "calscape_url": "https://calscape.org/Dichelostemma-congestum-%28Ookow%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Dichelostemma_congestum_image52.jpg",
+    "water": "Very Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Blue, Lavender, Purple",
+    "height": "4 in"
+  },
+  {
+    "id": 189,
+    "name": "Dichelostemma ida-maia",
+    "search_name": "Dichelostemma ida-maia",
+    "category": "Bulb",
+    "common_name": "Firecracker Brodiaea",
+    "calscape_url": "https://calscape.org/Dichelostemma-ida-maia-%28Firecracker-Brodiaea%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Dichelostemma_ida-maia_image1.jpg",
+    "water": "Very Low",
+    "sun": "Full Sun, Partial Shade, Deep Shade",
+    "soil": [],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Cream, Red",
+    "height": "2 ft"
+  },
+  {
+    "id": 190,
+    "name": "Toxicoscordion fremontii",
+    "search_name": "Toxicoscordion fremontii",
+    "category": "Bulb",
+    "common_name": "Chaparral Zygadene",
+    "calscape_url": "https://calscape.org/Toxicoscordion-fremontii-%28Chaparral-Zygadene%29-2",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Zigadenus_fremontii_image63.jpg",
+    "water": "Very Low",
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "White, Cream",
+    "height": "2 ft"
+  },
+  {
+    "id": 191,
+    "name": "Triteleia hyacinthina",
+    "search_name": "Triteleia hyacinthina",
+    "category": "Bulb",
+    "common_name": "White Brodiaea",
+    "calscape_url": "https://calscape.org/Triteleia-hyacinthina-%28White-Brodiaea%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Triteleia_hyacinthina_image60.jpg",
+    "water": "Very Low",
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "White",
+    "height": "1 - 2 ft"
+  },
+  {
+    "id": 192,
+    "name": "Triteleia laxa",
+    "search_name": "Triteleia laxa",
+    "category": "Bulb",
+    "common_name": "Ithuriel's Spear",
+    "calscape_url": "https://calscape.org/Triteleia-laxa-%28Ithuriel%27s-Spear%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Triteleia_laxa_image65.jpg",
+    "water": "Very Low",
+    "sun": "Deep Shade, Partial Shade, Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Blue, Lavender, Purple, White",
+    "height": "2 ft"
+  },
+  {
+    "id": 193,
+    "name": "Clarkia amoena",
+    "search_name": "Clarkia amoena",
+    "category": "Annual",
+    "common_name": "Farewell To Spring",
+    "calscape_url": "https://calscape.org/Clarkia-amoena-%28Farewell-To-Spring%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Clarkia_amoena_image_6.jpg",
+    "water": "Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Lavender, Pink, Purple, Red",
+    "height": "2 - 3 ft"
+  },
+  {
+    "id": 194,
+    "name": "Clarkia purpurea",
+    "search_name": "Clarkia purpurea",
+    "category": "Annual",
+    "common_name": "Purple Clarkia",
+    "calscape_url": "https://calscape.org/Clarkia-purpurea-%28Purple-Clarkia%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Clarkia_purpurea_image50.jpg",
+    "water": "Low",
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Lavender, Pink, Purple, Red",
+    "height": "3 ft"
+  },
+  {
+    "id": 195,
+    "name": "Clarkia rubicunda",
+    "search_name": "Clarkia rubicunda",
+    "category": "Annual",
+    "common_name": "Ruby Chalice Clarkia",
+    "calscape_url": "https://calscape.org/Clarkia-rubicunda-%28Ruby-Chalice-Clarkia%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0702_0614.jpeg",
+    "water": "Very Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Summer"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August"
+    ],
+    "flower_color": "Pink, Red, Purple",
+    "height": "2 ft"
+  },
+  {
+    "id": 196,
+    "name": "Collinsia heterophylla",
+    "search_name": "Collinsia heterophylla",
+    "category": "Annual",
+    "common_name": "Purple Chinese Houses",
+    "calscape_url": "https://calscape.org/Collinsia-heterophylla-%28Purple-Chinese-Houses%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Collinsia_heterophylla_image16.jpg",
+    "water": "Low",
+    "sun": "Partial Shade, Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Medium",
+    "bloom_seasons": [
+      "Winter",
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Blue, Lavender, Purple",
+    "height": "4 - 19 in"
+  },
+  {
+    "id": 197,
+    "name": "Layia gaillardioides",
+    "search_name": "Layia gaillardioides",
+    "category": "Annual",
+    "common_name": "Woodland Layia",
+    "calscape_url": "https://calscape.org/Layia-gaillardioides-%28Woodland-Layia%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_0116_0181.jpeg",
+    "water": "Very Low",
+    "sun": "Full Sun",
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Yellow",
+    "height": "3 ft"
+  },
+  {
+    "id": 198,
+    "name": "Layia platyglossa",
+    "search_name": "Layia platyglossa",
+    "category": "Annual",
+    "common_name": "Common Tidy Tips",
+    "calscape_url": "https://calscape.org/Layia-platyglossa-%28Common-Tidy-Tips%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Layia_platyglossa_image5.jpg",
+    "water": "Low",
+    "sun": "Full Sun",
+    "soil": [
+      "Sandy",
+      "Clay",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Spring",
+      "Winter"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May",
+      "December",
+      "January",
+      "February"
+    ],
+    "flower_color": "Yellow",
+    "height": "6 - 24 in"
+  },
+  {
+    "id": 199,
+    "name": "Madia elegans",
+    "search_name": "Madia elegans",
+    "category": "Annual",
+    "common_name": "Spring Madia",
+    "calscape_url": "https://calscape.org/Madia-elegans-%28Spring-Madia%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Madia_elegans_image5.jpg",
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [],
+    "soil_drainage": "Fast, Medium, Slow",
+    "bloom_seasons": [
+      "Summer",
+      "Fall"
+    ],
+    "bloom_months": [
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November"
+    ],
+    "flower_color": "Yellow, Red",
+    "height": "4 - 6 ft"
+  },
+  {
+    "id": 200,
+    "name": "Nemophila menziesii",
+    "search_name": "Nemophila menziesii",
+    "category": "Annual",
+    "common_name": "Baby Blue Eyes",
+    "calscape_url": "https://calscape.org/Nemophila-menziesii-%28Baby-Blue-Eyes%29",
+    "image_url": "https://calscape.org/storage/app/ExtData/allimages/Photos/Nemophila_menziesii_image61.jpg",
+    "water": "Low",
+    "sun": "Full Sun, Partial Shade",
+    "soil": [
+      "Sandy",
+      "Loam"
+    ],
+    "soil_drainage": "Fast, Medium",
+    "bloom_seasons": [
+      "Spring"
+    ],
+    "bloom_months": [
+      "March",
+      "April",
+      "May"
+    ],
+    "flower_color": "Blue",
+    "height": "6 in"
+  },
+  {
+    "id": 201,
+    "name": "Thysanocarpus radians",
+    "search_name": "Thysanocarpus radians",
+    "category": "Annual",
+    "common_name": "Ribbed Fringepod",
+    "calscape_url": "https://calscape.org/Thysanocarpus-radians-%28Ribbed-Fringepod%29",
+    "image_url": "https://calscape.org/storage/app/species_images/calphotos/images/0000_0000_1109_0475.jpeg",
+    "water": null,
+    "sun": null,
+    "soil": [],
+    "soil_drainage": null,
+    "bloom_seasons": [],
+    "bloom_months": [],
+    "flower_color": "White, Purple",
+    "height": "1 - 2 ft"
+  }
+]

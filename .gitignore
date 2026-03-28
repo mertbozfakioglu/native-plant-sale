@@ -1,0 +1,7 @@
+node_modules/
+*.zip
+scrape_plants.py
+build_mission_blue_pptx.js
+mission_blue_plants*.pptx
+package*.json
+.DS_Store
